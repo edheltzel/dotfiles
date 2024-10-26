@@ -1209,22 +1209,14 @@
                                 "type": "basic"
                             },
                             {
-                                "description": "command + k = Kitty",
+                                "description": "command + e = Edit Dotfiles",
                                 "from": {
-                                    "key_code": "k",
-                                    "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_shift", "right_option"] }
-                                },
-                                "to": [{ "shell_command": "open -a Kitty" }],
-                                "type": "basic"
-                            },
-                            {
-                                "description": "command + t = Edit Dotfiles",
-                                "from": {
-                                    "key_code": "t",
+                                    "key_code": "e",
                                     "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_shift", "right_option"] }
                                 },
                                 "to": [{ "shell_command": "open raycast://script-commands/edit-dotfiles" }],
                                 "type": "basic"
+
                             },
                             {
                                 "description": "option + t = Raycast: Topgrade",
@@ -2926,6 +2918,15 @@
                                 "type": "basic"
                             },
                             {
+                                "description": "option + e = Edit Dotfiles",
+                                "from": {
+                                    "key_code": "e",
+                                    "modifiers": { "mandatory": ["left_option", "right_command", "right_control", "right_shift", "right_option"] }
+                                },
+                                "to": [{ "shell_command": "open raycast://script-commands/edit-dotfiles" }],
+                                "type": "basic"
+                            },
+                            {
                                 "description": "command + r = Spotify",
                                 "from": {
                                     "key_code": "r",
@@ -2935,21 +2936,12 @@
                                 "type": "basic"
                             },
                             {
-                                "description": "command + k = Kitty",
-                                "from": {
-                                    "key_code": "k",
-                                    "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_shift", "right_option"] }
-                                },
-                                "to": [{ "shell_command": "open -a Kitty" }],
-                                "type": "basic"
-                            },
-                            {
-                                "description": "command + t = Edit Dotfiles",
+                                "description": "command + t = kitty",
                                 "from": {
                                     "key_code": "t",
                                     "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_shift", "right_option"] }
                                 },
-                                "to": [{ "shell_command": "open raycast://script-commands/edit-dotfiles" }],
+                                "to": [{ "shell_command": "open -a Kitty" }],
                                 "type": "basic"
                             },
                             {
