@@ -728,6 +728,16 @@
                     }
                 ]
             },
+            "devices": [
+                {
+                    "identifiers": {
+                        "is_keyboard": true,
+                        "product_id": 480,
+                        "vendor_id": 13364
+                    },
+                    "manipulate_caps_lock_led": false
+                }
+            ],
             "fn_function_keys": [
                 {
                     "from": { "key_code": "f1" },
@@ -742,7 +752,8 @@
                     "to": [{ "key_code": "f5" }]
                 }
             ],
-            "name": "Keychron Q11 - CapLock Enhancements",
+            "name": "BigMac - Keychron Q11 CapsLock Mods",
+            "selected": true,
             "virtual_hid_keyboard": { "keyboard_type_v2": "ansi" }
         },
         {
@@ -2709,7 +2720,6 @@
                 ]
             },
             "name": "MacDaddy",
-            "selected": true,
             "virtual_hid_keyboard": { "keyboard_type_v2": "ansi" }
         }
     ]
