@@ -1,5 +1,4 @@
 @antfu/ni
-@bitwarden/cli
 @vscode/vsce
 cspell
 easy-sharing

@@ -1,0 +1,13 @@
+@antfu/ni
+@bitwarden/cli
+@vscode/vsce
+cspell
+easy-sharing
+intelephense
+lighthouse
+neovim
+typescript
+typescript-language-server
+wrangler
+@anthropic-ai/claude-code
+@google/gemini-cli
