@@ -244,13 +244,14 @@ cask 'keycastr'                    # Display keystrokes
 cask 'transnomino'                 # A batch rename utility
 cask 'calendr'                     # Calendar in menubar
 cask 'raycast', args: { require_sha: false } # Spotlight/Alfred alternative 
+
 # considering switching to tinycast or vorssaint
 cask 'vorssaint'
 cask 'shottr'               # Screenshot and recorder app
 cask 'macpacker'                  # Archive manager
 cask 'macusb'                     # Bootable USB installers
 cask 'homerow'                     # keyboard shortcuts for every button in macOS
-cask 'thaw'
+cask 'hiddenbar'
 
 # Keyboard+Mouse Hacks
 brew 'qmk/qmk/qmk'                 # Keyboard firmware
