@@ -24,3 +24,5 @@ x 2026-11-17 2026-11-17 Add Empryo harness integration to Rex +.dotfiles report:
 x 2026-11-17 2026-11-17 Fix Rex CLI Empryo launcher tab activation +.dotfiles report:config/AGENTS.md
 x 2026-11-17 2026-11-17 Label Rex Empryo launcher tabs and panes with DNA icon +.dotfiles report:config/AGENTS.md
 x 2026-11-17 Remove duplicate Rex cmd-comma chords; retain comma settings and Shift-Z zoom; verified live keymap and unchanged Alt bindings +.dotfiles
+x 2026-11-27 2026-11-27 Fix Rex keymap config loading and restore popup action registration +.dotfiles report:config/AGENTS.md
+2026-11-27 Diagnose Neovim Alt+Shift+J/K through Rex terminal input; config load repaired, modifier behavior unverified +.dotfiles
