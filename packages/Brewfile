@@ -217,12 +217,12 @@ cask 'gimp'
 cask 'openscad'             # 3D CAD Modeller
 cask 'freecad'              # 3D CAD - open source
 
+cask 'kicad'                # Electronics Design Automation - PCB design
+
 # 3D Slicers
 cask 'bambu-studio'
 cask 'orcaslicer'
 cask 'snapmaker-orca'
-
-cask 'kicad'                # Electronics Design Automation - PCB design
 
 # Media
 brew 'pandoc'               # Universal file converter
@@ -245,6 +245,10 @@ cask 'transnomino'                 # A batch rename utility
 cask 'calendr'                     # Calendar in menubar
 cask 'raycast', args: { require_sha: false } # Spotlight/Alfred alternative 
 
+# STT - Dictation
+cask 'fluidvoice'
+cask 'anomaly-hex'
+
 # considering switching to tinycast or vorssaint
 cask 'vorssaint'
 cask 'shottr'               # Screenshot and recorder app
@@ -263,6 +267,7 @@ cask 'karabiner-elements'          # Keyboard customization tool - paid
 cask 'leader-key'                  # Keyboard App launcher
 
 # Browsers
+
 cask 'choosy'                    # Choose which browser to open links in - Default
 cask 'brave-browser'
 cask 'firefox'
