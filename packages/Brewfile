@@ -290,6 +290,7 @@ cask 'zed'                            # Code editor - Rust
 # AI tooling and ADEs (AI/Agent Development Environment)
 cask 'ollama'
 brew 'ollama'
+cask 'unsloth'
 
 brew 'can1357/tap/omp'                # oh-my-pi 
 cask 'claude'                         # Claude Desktop
