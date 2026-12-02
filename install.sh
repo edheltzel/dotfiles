@@ -131,6 +131,7 @@ _run_stow() {
       _link_herdr_app
     fi
     substep_info "Stowing $pkg"
+    bash "$SCRIPT_DIR/scripts/relink-replaced.sh" "$pkg"
     if [ "$mode" = "lenient" ]; then
       stow --restow "$pkg" || substep_error "Stow conflict for '$pkg' — resolve manually then re-run './install.sh link'"
     else

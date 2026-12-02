@@ -30,27 +30,22 @@
               "bundleIdentifier" : "com.apple.Safari",
               "iconPath" : "/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/Resources/AppIconUpdated.icns",
               "name" : "Safari"
+            },
+            {
+              "bundleIdentifier" : "org.ladybird.Ladybird",
+              "iconPath" : "/Users/ed/Applications/Ladybird.app/Contents/Resources/app_icon.icns",
+              "name" : "Ladybird"
             }
           ],
           "display" : "PA278QV",
           "id" : "F2FF6C29-DB21-4FE1-BD75-CA0AEA36586C",
           "name" : "HQ",
           "openAppsOnActivation" : false,
-          "shortcut" : "ctrl+opt+shift+0",
+          "shortcut" : "cmd+ctrl+opt+0",
           "symbolIconName" : "bolt.horizontal.fill"
         },
         {
           "apps" : [
-            {
-              "bundleIdentifier" : "com.mitchellh.ghostty",
-              "iconPath" : "/Applications/Ghostty.app/Contents/Resources/Ghostty.icns",
-              "name" : "Ghostty"
-            },
-            {
-              "bundleIdentifier" : "com.github.wez.wezterm",
-              "iconPath" : "/Applications/WezTerm.app/Contents/Resources/terminal.icns",
-              "name" : "WezTerm"
-            },
             {
               "bundleIdentifier" : "dev.kdrag0n.MacVirt",
               "iconPath" : "/Applications/OrbStack.app/Contents/Resources/AppIcon.icns",
@@ -85,13 +80,28 @@
               "bundleIdentifier" : "dev.herdr.app",
               "iconPath" : "/Applications/Herdr.app/Contents/Resources/Herdr.icns",
               "name" : "Herdr"
+            },
+            {
+              "bundleIdentifier" : "com.superlogical.rex",
+              "iconPath" : "/Users/ed/Applications/Rex.app/Contents/Resources/App Icon.icns",
+              "name" : "Rex"
+            },
+            {
+              "bundleIdentifier" : "app.getmoshi.desktop",
+              "iconPath" : "/Users/ed/Applications/Moshi Go.app/Contents/Resources/AppIcon.icns",
+              "name" : "Moshi"
+            },
+            {
+              "bundleIdentifier" : "com.getinfinitary.infinitary",
+              "iconPath" : "/Users/ed/Applications/Infinitary.app/Contents/Resources/icon.icns",
+              "name" : "Infinitary"
             }
           ],
           "display" : "PA278QV",
           "id" : "2CA1D1D5-0B95-4A17-8191-1DC68C7F1AD6",
           "name" : "Code",
           "openAppsOnActivation" : false,
-          "shortcut" : "ctrl+opt+shift+1",
+          "shortcut" : "cmd+ctrl+opt+1",
           "symbolIconName" : "apple.terminal.fill"
         },
         {
@@ -126,7 +136,7 @@
           "id" : "9BBF0FD6-62D0-4016-951F-321ED66BAE2B",
           "name" : "AI",
           "openAppsOnActivation" : false,
-          "shortcut" : "ctrl+opt+shift+2",
+          "shortcut" : "cmd+ctrl+opt+2",
           "symbolIconName" : "poweroutlet.type.f.fill"
         },
         {
@@ -135,11 +145,6 @@
               "bundleIdentifier" : "com.canva.affinity",
               "iconPath" : "/Applications/Affinity.app/Contents/Resources/AppIcon.icns",
               "name" : "Affinity"
-            },
-            {
-              "bundleIdentifier" : "ai.artcraft.app",
-              "iconPath" : "/Applications/ArtCraft.app/Contents/Resources/icon.icns",
-              "name" : "ArtCraft"
             },
             {
               "bundleIdentifier" : "dev.hyperframes.desktop",
@@ -170,13 +175,18 @@
               "bundleIdentifier" : "ai.storyteller.photocraft",
               "iconPath" : "/Applications/PhotoCraft.app/Contents/Resources/PhotoCraft.icns",
               "name" : "PhotoCraft"
+            },
+            {
+              "bundleIdentifier" : "org.kicad.kicad",
+              "iconPath" : "/Applications/KiCad/KiCad.app/Contents/Resources/kicad.icns",
+              "name" : "KiCad"
             }
           ],
           "display" : "PA278QV",
           "id" : "6EF5BD8F-93B9-4FEE-839A-A43DCDA452BB",
           "name" : "Design",
           "openAppsOnActivation" : false,
-          "shortcut" : "ctrl+opt+shift+3",
+          "shortcut" : "cmd+ctrl+opt+3",
           "symbolIconName" : "paintpalette.fill"
         },
         {
@@ -241,7 +251,7 @@
           "id" : "99CE3154-9162-471D-A9DC-5C894F35CF19",
           "name" : "Notes",
           "openAppsOnActivation" : false,
-          "shortcut" : "ctrl+opt+shift+4",
+          "shortcut" : "cmd+ctrl+opt+4",
           "symbolIconName" : "text.document.fill"
         },
         {
@@ -280,13 +290,18 @@
               "bundleIdentifier" : "com.invoiceninja.app",
               "iconPath" : "/Applications/Invoice Ninja.app/Contents/Resources/AppIcon.icns",
               "name" : "Invoice Ninja"
+            },
+            {
+              "bundleIdentifier" : "com.apple.Dictionary",
+              "iconPath" : "/System/Applications/Dictionary.app/Contents/Resources/AppIconLoc.icns",
+              "name" : "Dictionary"
             }
           ],
           "display" : "PA278QV",
           "id" : "6686D9E1-DF4D-4645-805A-30A4051A71D5",
           "name" : "Comms",
           "openAppsOnActivation" : false,
-          "shortcut" : "ctrl+opt+shift+5",
+          "shortcut" : "cmd+ctrl+opt+5",
           "symbolIconName" : "ellipsis.message.fill"
         },
         {
@@ -340,13 +355,18 @@
               "bundleIdentifier" : "ai.storyteller.cadcraft",
               "iconPath" : "/Applications/CADCraft.app/Contents/Resources/CADCraft.icns",
               "name" : "CADCraft"
+            },
+            {
+              "bundleIdentifier" : "dev.nurb.desktop",
+              "iconPath" : "/Users/ed/Applications/nurb.app/Contents/Resources/icon.icns",
+              "name" : "nurb"
             }
           ],
           "display" : "PA328QV",
           "id" : "8B61C7EF-0B35-416F-861D-674667BD7E0E",
           "name" : "3D",
           "openAppsOnActivation" : false,
-          "shortcut" : "ctrl+opt+shift+6",
+          "shortcut" : "cmd+ctrl+opt+6",
           "symbolIconName" : "move.3d"
         }
       ]

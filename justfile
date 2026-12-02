@@ -41,6 +41,7 @@ stow pkg="":
             test -e ~/.empryo/config.json || { cp dots/.empryo/config.json ~/.empryo/config.json && chmod 600 ~/.empryo/config.json; }; \
         fi; \
         if [ "{{pkg}}" = "config" ]; then bash scripts/link-herdr-app.sh || exit 1; fi; \
+        bash scripts/relink-replaced.sh {{pkg}}; \
         stow {{pkg}}; \
         echo "{{pkg}} stowed successfully"; \
     else \
@@ -75,6 +76,7 @@ update:
         if [ "$pkg" = "zsh" ]; then \
             rm -f ~/.config/zsh/.zcompdump*; \
         fi; \
+        bash scripts/relink-replaced.sh $pkg; \
         stow --restow $pkg || failed="$failed $pkg"; \
     done; \
     if [ -n "$failed" ]; then \

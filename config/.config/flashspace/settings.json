@@ -27,14 +27,14 @@
       "name" : "OrbStack"
     },
     {
-      "bundleIdentifier" : "com.raycast.macos",
-      "iconPath" : "/Applications/Raycast.app/Contents/Resources/production-appicon.icns",
-      "name" : "Raycast"
-    },
-    {
       "bundleIdentifier" : "com.vorssaint.utils",
       "iconPath" : "/Applications/Vorssaint.app/Contents/Resources/AppIcon.icns",
       "name" : "Vorssaint"
+    },
+    {
+      "bundleIdentifier" : "com.raycast.macos",
+      "iconPath" : "/Applications/Raycast.app/Contents/Resources/production-appicon.icns",
+      "name" : "Raycast"
     }
   ],
   "focusFrontmostWindow" : false,
@@ -84,8 +84,8 @@
   "swipeThreshold" : 0.2,
   "swipeUp3FingerAction" : "none",
   "swipeUp4FingerAction" : "none",
-  "switchToNextWorkspace" : "ctrl+opt+shift+u",
-  "switchToPreviousWorkspace" : "ctrl+opt+shift+i",
+  "switchToNextWorkspace" : "cmd+ctrl+opt+i",
+  "switchToPreviousWorkspace" : "cmd+ctrl+opt+u",
   "switchWorkspaceOnCursorScreen" : false,
   "switchWorkspaceWhenPipCloses" : true,
   "toggleFlashSpace" : "ctrl+opt+shift+f6",
