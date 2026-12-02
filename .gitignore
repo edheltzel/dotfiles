@@ -71,27 +71,11 @@ banks/
 *.orig
 
 ### Empryo ###
-# Repo-local .empryo/ (project agents, genome, sessions) stays ignored.
-# Anchored so it does not also hide dots/.empryo.
-/.empryo
-# Global config tracked under dots/.empryo; runtime state stays in ~/.empryo.
-dots/.empryo/*
-!dots/.empryo/config.json
-# EMPRYO.md is published by `gap sync` into ~/.empryo, not owned here.
-!dots/.empryo/tui-layout.json
-!dots/.empryo/orchestrations/
-!dots/.empryo/.empryo/
-dots/.empryo/.empryo/*
-!dots/.empryo/.empryo/memory-config.json
+/.empryo/*/**
 
-### no-mistakes (config only; runtime state stays in ~/.no-mistakes) ###
-dots/.no-mistakes/*
-!dots/.no-mistakes/config.yaml
 
-### tool-managed git clones (installed by herdr / gh, not vendored) ###
+### Herdr ###
 config/.config/herdr/plugins/github/
-
-### herdr runtime state (rewritten every run; live copies stay in ~/.config/herdr) ###
 config/.config/herdr/.plugins.lock
 config/.config/herdr/herdr.sock.agent
 config/.config/herdr/release-notes.json
