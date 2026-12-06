@@ -244,6 +244,7 @@ cask 'keycastr'                    # Display keystrokes
 cask 'transnomino'                 # A batch rename utility
 cask 'calendr'                     # Calendar in menubar
 cask 'raycast', args: { require_sha: false } # Spotlight/Alfred alternative 
+cask 'airstats'
 
 # STT - Dictation
 cask 'fluidvoice'
