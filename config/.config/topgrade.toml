@@ -2,7 +2,8 @@
 paths = ["~/.config/topgrade.d/custom.toml"]
 
 [misc]
-pre_sudo = false
+pre_sudo = true
+sudo_loop = true
 disable = [
   "system",
   "vscode",
