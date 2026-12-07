@@ -28,7 +28,7 @@
 
 [[harness]]
 label = "Herdr"
-color = "B392D7"
+color = "9D8CFF"
 binary = "brew"
 installed = "herdr"
 version = "herdr"
@@ -36,68 +36,70 @@ args = "upgrade herdr"
 
 [[harness]]
 label = "Pi+Extensions"
-color = "0874D5"
+color = "5BA8FF"
 binary = "pi"
 args = "update --all"
 
 [[harness]]
 label = "Jcode"
-color = "C1A510"
+color = "C4A1FF"
 binary = "jcode"
 version = "jcode"
 args = "update"
 
 [[harness]]
 label = "Claude Code"
-color = "B3540B"
+color = "FF8C6B"
 binary = "claude"
 version = "claude"
 args = "update"
 
 [[harness]]
 label = "OMP Marketplace"
-color = "D454B7"
+color = "E07BC4"
 binary = "omp"
 version = "omp"
 args = "plugin marketplace update"
 
 [[harness]]
 label = "OMP Plugins"
-color = "D454B7"
+color = "C98BD4"
 binary = "omp"
 version = "omp"
 args = "update --plugins"
 
 [[harness]]
 label = "OMP"
-color = "D494B7"
+color = "B39DDB"
 binary = "omp"
 version = "omp"
 args = "update --force"
 
 [[harness]]
 label = "Plannotator"
-color = "7494D7"
+color = "6EC8E0"
 binary = "bash"
 installed = "plannotator"
 args = ["-o", "pipefail", "-c", "curl -fsSL https://plannotator.ai/install.sh | bash"]
 
 [[harness]]
 label = "Cursor Agent"
-color = "D47497"
+color = "F2A2C0"
 binary = "cursor-agent"
 version = "cursor-agent"
 args = "update"
 
 [[harness]]
 label = "Empryo"
-color = "D4A474"
+color = "8FB9D6"
 binary = "empryo"
 version = "empryo"
 args = "update"
 
 [[harness]]
 label = "Skills"
-color = "8C8C8F"
-binary = "skills"
-args = "update -g -y"
+color = "A9B4D0"
+binary = "gap"
+installed = "gap"
+version = "gap"
+args = "update"
