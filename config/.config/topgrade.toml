@@ -28,9 +28,9 @@ disable = [
 ]
 ignore_failures = ["bun_packages"]
 assume_yes = true
-no_retry = true
+ask_retry = false
 cleanup = true
-skip_notify = true
+notify_end = "never"
 
 [composer]
 self_update = true
