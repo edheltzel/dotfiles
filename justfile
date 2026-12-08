@@ -66,7 +66,7 @@ herdr-app:
 # Restow all dotfiles packages
 update:
     @bash scripts/link-herdr-app.sh
-    @mkdir -p ~/.no-mistakes ~/.empryo/.empryo ~/.empryo/orchestrations
+    @mkdir -p ~/.empryo/.empryo ~/.empryo/orchestrations
     @test -e ~/.empryo/config.json || { cp dots/.empryo/config.json ~/.empryo/config.json && chmod 600 ~/.empryo/config.json; }
     @failed=""; \
     for pkg in {{stow_packages}}; do \
