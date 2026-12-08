@@ -1,24 +1,19 @@
 [git]
 pull_predefined = false
 repos = [
-  "/Users/ed/Developer/TUIApps/herdr/",
-  "/Users/ed/Developer/AI/Skills/Beagle/",
-  "/Users/ed/Developer/AI/Skills/claude-cybersecurity/",
-  "/Users/ed/Developer/AI/Skills/claude-seo/",
-  "/Users/ed/Developer/AI/Skills/claude-obsidian/",
-  "/Users/ed/Developer/AI/Skills/MattPocock/",
-  "/Users/ed/Developer/AI/Skills/CompoundEngineering/",
-  "/Users/ed/Developer/AI/Skills/DoxFramework/",
+  "~/Developer/Contributions/HerdrTUI/",
+  "~/Developer/AI/Skills/Beagle/",
+  "~/Developer/AI/Skills/claude-cybersecurity/",
+  "~/Developer/AI/Skills/claude-seo/",
+  "~/Developer/AI/Skills/claude-obsidian/",
+  "~/Developer/AI/Skills/MattPocock/",
+  "~/Developer/AI/Skills/CompoundEngineering/",
+  "~/Developer/AI/Skills/DoxFramework/",
 ]
-# Custom Pre-commands
-[pre_commands]
-"Brew - Pin omp" = "brew list --formula omp &>/dev/null; and brew pin omp"
-
 # Custom commands
 [commands]
 "grit" = "grit update"
 "Agent Updates" = "fish --interactive --command aup"
-"LazyVim Plugins" = "nvim --headless -c 'Lazy! sync' +qa &>/dev/null; and echo 'LazyVim Plugins Update Complete'"
 "Treesitter Parsers" = "nvim --headless -c 'sleep 100m' -c 'TSUpdate' -c 'qa' &>/dev/null; and echo 'Treesitter Update Complete'"
 "Fisher Plugins" = "fisher update &>/dev/null; and echo 'Fisher Update Complete'"
 
