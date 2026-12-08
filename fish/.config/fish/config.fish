@@ -65,7 +65,7 @@ set -gx PATH $HOME/.empryo/bin $PATH
 
 eval (/opt/homebrew/bin/brew shellenv fish)
 
-# Go-installed tools (gap, local no-mistakes `make install`) must beat ~/.local/bin, which installers above prepend
+# Go-installed tools (gap) must beat ~/.local/bin, which installers above prepend
 fish_add_path -gm $GOPATH/bin
 
 # Vite+ shims must beat Homebrew's node (brew shellenv above prepends /opt/homebrew/bin)
