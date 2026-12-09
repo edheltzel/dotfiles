@@ -19,26 +19,26 @@
 cask_args appdir: '/Applications', require_sha: true
 
 # Taps
-tap 'buo/cask-upgrade'	# Upgrade casks
-tap 'eddieantonio/eddieantonio' # Eddie Antonio's Homebrew Tap
-tap 'github/gh'	# Interact with GitHub PRs, issues, repos
-tap 'kyoh86/tap' 								# for 'sd' - RegEx find and replace (better sed) - Rust
-tap 'over-sh/bun' 							# All-in-one toolkit for JS/TS
-tap 'sass/sass'	# Sass
-tap 'teamookla/speedtest'	# Command line speed test utility
-tap 'julien-cpsn/atac'          # A simple API client (postman like) in your terminal
-tap 'FelixKratz/formulae'       # A tap for Janky Borders see brew borders
-tap 'marcus/tap'                # For sidecar and td
+tap 'buo/cask-upgrade'           # Upgrade casks
+tap 'eddieantonio/eddieantonio'  # Eddie Antonio's Homebrew Tap
+tap 'github/gh'                  # Interact with GitHub PRs, issues, repos
+tap 'kyoh86/tap'                 # for ' sd' - RegEx find and replace (better sed) - Rust
+tap 'over-sh/bun'                # All-i n-one toolkit for JS/TS
+tap 'sass/sass'                  # Sass
+tap 'teamookla/speedtest'        # Command line speed test utility
+tap 'julien-cpsn/atac'           # A simple API client (postman like) in your terminal
+tap 'FelixKratz/formulae'        # A tap for Janky Borders see brew borders
+tap 'marcus/tap'                 # For sidecar and td
 tap 'gromgit/brewtils'
-tap 'rjyo/moshi'                # Moshi mobile SSH client host tools
+tap 'rjyo/moshi'                 # Moshi mobile SSH client host tools
 tap 'yetanotherbrowser/tap'      # Yab browser
+tap 'ardia-browser/tap'
 
 #############################################################
 # 1. Command Line                                           #
 #############################################################
 brew 'fish'                                 # My Default Shell
 brew 'starship'                             # Cross-shell prompt - Rust
-#brew 'jandedobbeleer/oh-my-posh/oh-my-posh' # Cross-shell prompt - Go
 
 # zsh plugins
 brew 'antidote'                            # Zsh plugin manager (lightweight, no Oh My Zsh)
@@ -48,8 +48,6 @@ brew 'olets/tap/zsh-abbr'                  # Abbreviations for zsh
 
 # CLI Essentials
 brew 'git'          # Version control
-#brew 'jj'           # Version control
-#brew 'lazyjj'       # TUI for jj (Jujutsu)
 brew 'neovim'       # Text editor
 brew 'stow'         # Dotfile manager for symlinks
 brew 'topgrade'     # Upgrade all the things - Rust
@@ -82,11 +80,11 @@ brew 'poppler'              # PDF rendering library
 brew 'ripgrep'              # better grep - Rust
 brew 'rsync'                # Fast incremental file transfer
 brew 'sd'                   # better sed - Rust
-brew 'superfile'                 # File manager - Go
+brew 'superfile'            # File manager - Go
 brew 'yazi'                 # File manager - Rust
 brew 'zoxide'               # better cd/jump - Rust
-brew 'localsend-cli'
-cask 'localsend'
+brew 'localsend-cli'        # airdrop for apple devices
+cask 'localsend'            # gui airdrop for apple devices
 
 # CLI Image Processing and Compression
 brew 'ffmpegthumbnailer'    # Create thumbnails from videos
@@ -98,7 +96,6 @@ brew 'mozjpeg'              # JPEG image compression
 brew 'optipng'              # PNG image compression
 brew 'pango'                # Text layout and rendering
 brew 'exiftool'
-# brew 'glow'                 # Render Markdown on the CLI
 brew 'vhs'                  # Write terminal GIFs as code
 brew 'tamnd/tap/kage'
 
@@ -119,10 +116,9 @@ brew 'todo-txt'
 brew 'lazydocker' # Full Docker management app - Go
 brew 'lazygit' # TUI for git - Go
 
-# CLI Docs and Cheat-sheets
-brew 'tealdeer' # better tldr - Rust
 
 # CLI Misc
+brew 'tealdeer' # better tldr - Rust
 brew 'figlet'        # Output text as big ASCII art text
 brew 'fastfetch'     # Show system data and distro info
 
@@ -191,18 +187,18 @@ brew 'hyperfine'          # Benchmark command-line programs
 cask 'wireshark'          # Network protocol analyzer
 brew 'termshark'
 brew 'socat'
-brew 'boring'            # ssh tunel
-brew 'clamav'            # Open source virus scanning suite
-brew 'gnupg'             # GNU Privacy Guard
-brew 'lynis'             # Scan system for common security issues
-brew 'nss'               # Network Security Services
-brew 'openssl'           # Cryptography and SSL/TLS Toolkit
-brew 'ssh-copy-id'       # Copy SSH keys to remote hosts
-brew 'sshs'              # Terminal user interface for SSH - Rust
-brew 'mosh'              # Mobile shell - roaming remote terminal over UDP
+brew 'boring'             # ssh tunel
+brew 'clamav'             # Open source virus scanning suite
+brew 'gnupg'              # GNU Privacy Guard
+brew 'lynis'              # Scan system for common security issues
+brew 'nss'                # Network Security Services
+brew 'openssl'            # Cryptography and SSL/TLS Toolkit
+brew 'ssh-copy-id'        # Copy SSH keys to remote hosts
+brew 'sshs'               # Terminal user interface for SSH - Rust
+brew 'mosh'               # Mobile shell - roaming remote terminal over UDP
+cask 'gpg-suite'          # GPG encryption files
+brew 'age'                # Simple, modern and secure encryption tool - Go
 brew 'moshi-hook', restart_service: true # Moshi app agent hooks (rjyo/moshi)
-cask 'gpg-suite'         # GPG encryption files
-brew 'age'               # Simple, modern and secure encryption tool - Go
 
 #############################################################
 # 3. Desktop Applications                                   #
@@ -210,8 +206,6 @@ brew 'age'               # Simple, modern and secure encryption tool - Go
 
 # Creativity
 cask 'affinity'             # Affinity.studio
-cask 'inkscape'
-cask 'gimp'
 
 # 3D Modeling & CAD
 cask 'openscad'             # 3D CAD Modeller
@@ -231,12 +225,12 @@ brew 'webp'                 # WebP image format
 cask 'obs'                  # Screen recorder
 
 cask 'google-drive'         # Cloud storage
-cask 'tailscale-app'
-cask 'tigervnc'
 brew 'orbstack'             # Docker image viewer
-cask 'fluidvoice'           # STT
+cask 'fluidvoice'
 
 # Utility Applications
+cask 'tigervnc'
+cask 'tailscale-app'
 cask 'alt-tab'                     # Replace for cmd+tab
 cask 'bitwarden'                   # Password manager
 brew 'm-cli'                       # All in one MacOS management CLI app: m help
@@ -244,17 +238,12 @@ cask 'keycastr'                    # Display keystrokes
 cask 'transnomino'                 # A batch rename utility
 cask 'calendr'                     # Calendar in menubar
 cask 'raycast', args: { require_sha: false } # Spotlight/Alfred alternative 
-cask 'airstats'
 
-# STT - Dictation
-cask 'fluidvoice'
-cask 'anomaly-hex'
-
-# considering switching to tinycast or vorssaint
 cask 'vorssaint'
-cask 'shottr'               # Screenshot and recorder app
-cask 'macpacker'                  # Archive manager
-cask 'macusb'                     # Bootable USB installers
+cask 'shottr'                      # Screenshot and recorder app
+cask 'bettershot'                  # Screenshot and recorder app
+cask 'macpacker'                   # Archive manager
+cask 'macusb'                      # Bootable USB installers
 cask 'homerow'                     # keyboard shortcuts for every button in macOS
 cask 'hiddenbar'
 
@@ -265,15 +254,14 @@ cask 'vial'                        # Keyboard configuration desktop client
 cask 'bazecor'                     # Keyboard config for Dygma Defy keyboard
 
 cask 'karabiner-elements'          # Keyboard customization tool - paid
-cask 'leader-key'                  # Keyboard App launcher
+#cask 'leader-key'  <-- use keywink instead 
 
 # Browsers
-
 cask 'choosy'                    # Choose which browser to open links in - Default
-cask 'brave-browser'
 cask 'firefox'
 cask 'google-chrome'
 cask 'yab'                       # Yab - Arc-like WebKit browser with AI (yetanotherbrowser/tap)
+cask 'ardia'
 
 # Fonts
 cask 'sf-symbols'
