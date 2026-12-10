@@ -170,3 +170,15 @@
 	allowedSignersFile = /Users/ed/.ssh/allowed_signers
 [include]
 	path = ~/.gitconfig.local
+[credential "https://origin.cursor.com/git"]
+	helper = 
+	helper = !/Users/ed/.local/bin/origin credential-helper
+[credential "https://origin.cursor.com"]
+	helper = 
+	helper = !/Users/ed/.local/bin/origin credential-helper
+[http "https://origin.cursor.com"]
+	postBuffer = 67108864
+[fetch]
+	uriprotocols = https
+[transfer]
+	bundleURI = true

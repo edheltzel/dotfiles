@@ -8,6 +8,7 @@
 # Source GH repository: https://github.com/edheltzel/Brewfile #
 # See brew docs for more info: https://docs.brew.sh/Manpage   #
 #                                                             #
+# 0. Taps                                                     #
 # 1. Command Line                                             #
 # 2. Software Dev                                             #
 # 3. Desktop Apps                                             #
@@ -18,7 +19,9 @@
 # Options
 cask_args appdir: '/Applications', require_sha: true
 
-# Taps
+#############################################################
+# 0. Taps                                                   #
+#############################################################
 tap 'buo/cask-upgrade'           # Upgrade casks
 tap 'eddieantonio/eddieantonio'  # Eddie Antonio's Homebrew Tap
 tap 'github/gh'                  # Interact with GitHub PRs, issues, repos
@@ -31,8 +34,10 @@ tap 'FelixKratz/formulae'        # A tap for Janky Borders see brew borders
 tap 'marcus/tap'                 # For sidecar and td
 tap 'gromgit/brewtils'
 tap 'rjyo/moshi'                 # Moshi mobile SSH client host tools
+
 tap 'yetanotherbrowser/tap'      # Yab browser
 tap 'ardia-browser/tap'
+tap 'niklas-heer/tap/'
 
 #############################################################
 # 1. Command Line                                           #
@@ -279,6 +284,7 @@ cask 'cyberduck'                      # Mount remote storage locations
 cask 'obsidian'                       # PKM editor
 cask 'sequel-ace'                     # MySQL database management
 cask 'markdown-preview'               # Markdown editor
+cask 'focal'
 cask 'zed'                            # Code editor - Rust
 
 # AI tooling and ADEs (AI/Agent Development Environment)
