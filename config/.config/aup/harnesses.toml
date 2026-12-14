@@ -11,20 +11,6 @@
 # binary = "opencode"
 # version = "opencode"
 # args = "upgrade"
-#
-# [[harness]]
-# label = "Prime-agent"
-# color = "7081d0"
-# binary = "prime-agent"
-# version = "prime-agent"
-# args = "update --force"
-#
-# [[harness]]
-# label = "Hermes"
-# color = "454759"
-# binary = "prime-agent"
-# version = "prime-agent"
-# args = "update --force"
 
 [[harness]]
 label = "Empryo"
@@ -39,12 +25,6 @@ color = "FF8C6B"
 binary = "claude"
 version = "claude"
 args = "update"
-
-[[harness]]
-label = "Pi+Extensions"
-color = "5BA8FF"
-binary = "pi"
-args = "update --all"
 
 [[harness]]
 label = "Codex"
@@ -62,11 +42,10 @@ version = "grok"
 args = "update"
 
 [[harness]]
-label = "Jcode"
-color = "C4A1FF"
-binary = "jcode"
-version = "jcode"
-args = "update"
+label = "Pi + Extensions"
+color = "5BA8FF"
+binary = "pi"
+args = "update --all"
 
 [[harness]]
 label = "OMP Marketplace"
