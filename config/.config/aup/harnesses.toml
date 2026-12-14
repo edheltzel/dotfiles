@@ -27,12 +27,18 @@
 # args = "update --force"
 
 [[harness]]
-label = "Herdr"
-color = "9D8CFF"
-binary = "brew"
-installed = "herdr"
-version = "herdr"
-args = "upgrade herdr"
+label = "Empryo"
+color = "8FB9D6"
+binary = "empryo"
+version = "empryo"
+args = "update"
+
+[[harness]]
+label = "Claude Code"
+color = "FF8C6B"
+binary = "claude"
+version = "claude"
+args = "update"
 
 [[harness]]
 label = "Pi+Extensions"
@@ -41,17 +47,25 @@ binary = "pi"
 args = "update --all"
 
 [[harness]]
+label = "Codex"
+color = "7FD1AE"
+binary = "brew"
+installed = "codex"
+version = "/opt/homebrew/bin/codex"
+args = "upgrade --cask codex"
+
+[[harness]]
+label = "Grok"
+color = "E6E6E6"
+binary = "grok"
+version = "grok"
+args = "update"
+
+[[harness]]
 label = "Jcode"
 color = "C4A1FF"
 binary = "jcode"
 version = "jcode"
-args = "update"
-
-[[harness]]
-label = "Claude Code"
-color = "FF8C6B"
-binary = "claude"
-version = "claude"
 args = "update"
 
 [[harness]]
@@ -78,16 +92,10 @@ args = "update --force"
 [[harness]]
 label = "Cursor Agent"
 color = "F2A2C0"
-binary = "cursor-agent"
-version = "cursor-agent"
-args = "update"
-
-[[harness]]
-label = "Empryo"
-color = "8FB9D6"
-binary = "empryo"
-version = "empryo"
-args = "update"
+binary = "brew"
+installed = "/opt/homebrew/bin/cursor-agent"
+version = "/opt/homebrew/bin/cursor-agent"
+args = "upgrade --cask cursor-cli"
 
 [[harness]]
 label = "Skills"
