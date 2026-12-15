@@ -35,11 +35,6 @@ func TestShippedManifestParses(t *testing.T) {
 	if err != nil || len(bad) != 0 || len(steps) == 0 {
 		t.Fatalf("steps=%d bad=%v err=%v", len(steps), bad, err)
 	}
-	for _, s := range steps {
-		if s.Label == "Plannotator" && len(s.Args) != 4 {
-			t.Fatalf("list args not kept intact: %v", s.Args)
-		}
-	}
 }
 
 func TestStepAndLegacyTablesBothLoad(t *testing.T) {

@@ -98,7 +98,6 @@ if status is-interactive
     abbr --add cgii 'codegraph index'
 
     # Git
-    abbr --add th treehouse
     abbr --add lw lazyworktree
     abbr --add lg lazygit
 
