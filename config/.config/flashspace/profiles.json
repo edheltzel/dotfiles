@@ -7,16 +7,6 @@
         {
           "apps" : [
             {
-              "bundleIdentifier" : "com.brave.Browser",
-              "iconPath" : "/Applications/Brave Browser.app/Contents/Resources/app.icns",
-              "name" : "Brave Browser"
-            },
-            {
-              "bundleIdentifier" : "org.mozilla.firefox",
-              "iconPath" : "/Applications/Firefox.app/Contents/Resources/firefox.icns",
-              "name" : "Firefox"
-            },
-            {
               "bundleIdentifier" : "com.google.Chrome",
               "iconPath" : "/Applications/Google Chrome.app/Contents/Resources/app.icns",
               "name" : "Google Chrome"
@@ -35,41 +25,26 @@
               "bundleIdentifier" : "org.ladybird.Ladybird",
               "iconPath" : "/Users/ed/Applications/Ladybird.app/Contents/Resources/app_icon.icns",
               "name" : "Ladybird"
+            },
+            {
+              "bundleIdentifier" : "com.ardia.browser",
+              "iconPath" : "/Applications/Ardia.app/Contents/Resources/AppIcon.icns",
+              "name" : "Ardia"
             }
           ],
           "display" : "PA278QV",
           "id" : "F2FF6C29-DB21-4FE1-BD75-CA0AEA36586C",
           "name" : "HQ",
           "openAppsOnActivation" : false,
-          "shortcut" : "cmd+ctrl+opt+0",
+          "shortcut" : "cmd+ctrl+1",
           "symbolIconName" : "bolt.horizontal.fill"
         },
         {
           "apps" : [
             {
-              "bundleIdentifier" : "dev.kdrag0n.MacVirt",
-              "iconPath" : "/Applications/OrbStack.app/Contents/Resources/AppIcon.icns",
-              "name" : "OrbStack"
-            },
-            {
-              "bundleIdentifier" : "dev.empryo.desktop",
-              "iconPath" : "/Applications/Empryo.app/Contents/Resources/icon.icns",
-              "name" : "Empryo"
-            },
-            {
-              "bundleIdentifier" : "com.todesktop.230313mzl4w4u92",
-              "iconPath" : "/Applications/Cursor.app/Contents/Resources/Cursor.icns",
-              "name" : "Cursor"
-            },
-            {
               "bundleIdentifier" : "dev.zed.Zed",
               "iconPath" : "/Applications/Zed.app/Contents/Resources/Zed.icns",
               "name" : "Zed"
-            },
-            {
-              "bundleIdentifier" : "so.stencil.tern",
-              "iconPath" : "/Applications/Tern.app/Contents/Resources/tern.icns",
-              "name" : "Tern"
             },
             {
               "bundleIdentifier" : "net.kovidgoyal.kitty",
@@ -83,33 +58,8 @@
             },
             {
               "bundleIdentifier" : "com.superlogical.rex",
-              "iconPath" : "/Users/ed/Applications/Rex.app/Contents/Resources/App Icon.icns",
+              "iconPath" : "/Applications/Rex.app/Contents/Resources/App Icon.icns",
               "name" : "Rex"
-            },
-            {
-              "bundleIdentifier" : "app.getmoshi.desktop",
-              "iconPath" : "/Users/ed/Applications/Moshi Go.app/Contents/Resources/AppIcon.icns",
-              "name" : "Moshi"
-            },
-            {
-              "bundleIdentifier" : "com.getinfinitary.infinitary",
-              "iconPath" : "/Users/ed/Applications/Infinitary.app/Contents/Resources/icon.icns",
-              "name" : "Infinitary"
-            }
-          ],
-          "display" : "PA278QV",
-          "id" : "2CA1D1D5-0B95-4A17-8191-1DC68C7F1AD6",
-          "name" : "Code",
-          "openAppsOnActivation" : false,
-          "shortcut" : "cmd+ctrl+opt+1",
-          "symbolIconName" : "apple.terminal.fill"
-        },
-        {
-          "apps" : [
-            {
-              "bundleIdentifier" : "com.stablyai.orca",
-              "iconPath" : "/Applications/Orca.app/Contents/Resources/icon.icns",
-              "name" : "Orca"
             },
             {
               "bundleIdentifier" : "com.anthropic.claudefordesktop",
@@ -130,14 +80,29 @@
               "bundleIdentifier" : "app.omlx",
               "iconPath" : "/Applications/oMLX.app/Contents/Resources/AppIcon.icns",
               "name" : "oMLX"
+            },
+            {
+              "bundleIdentifier" : "com.todesktop.230313mzl4w4u92",
+              "iconPath" : "/Applications/Grok Build.app/Contents/Resources/Cursor.icns",
+              "name" : "Grok Build"
+            },
+            {
+              "bundleIdentifier" : "com.getinfinitary.infinitary",
+              "iconPath" : "/Applications/Infinitary.app/Contents/Resources/icon.icns",
+              "name" : "Infinitary"
+            },
+            {
+              "bundleIdentifier" : "ai.storyteller.craft-anything",
+              "iconPath" : "/Applications/Craft Anything.app/Contents/Resources/craft-anything.icns",
+              "name" : "Craft Anything"
             }
           ],
           "display" : "PA278QV",
-          "id" : "9BBF0FD6-62D0-4016-951F-321ED66BAE2B",
-          "name" : "AI",
+          "id" : "2CA1D1D5-0B95-4A17-8191-1DC68C7F1AD6",
+          "name" : "Code",
           "openAppsOnActivation" : false,
-          "shortcut" : "cmd+ctrl+opt+2",
-          "symbolIconName" : "poweroutlet.type.f.fill"
+          "shortcut" : "cmd+ctrl+2",
+          "symbolIconName" : "apple.terminal.fill"
         },
         {
           "apps" : [
@@ -180,132 +145,22 @@
               "bundleIdentifier" : "org.kicad.kicad",
               "iconPath" : "/Applications/KiCad/KiCad.app/Contents/Resources/kicad.icns",
               "name" : "KiCad"
-            }
-          ],
-          "display" : "PA278QV",
-          "id" : "6EF5BD8F-93B9-4FEE-839A-A43DCDA452BB",
-          "name" : "Design",
-          "openAppsOnActivation" : false,
-          "shortcut" : "cmd+ctrl+opt+3",
-          "symbolIconName" : "paintpalette.fill"
-        },
-        {
-          "apps" : [
-            {
-              "bundleIdentifier" : "md.obsidian",
-              "iconPath" : "/Applications/Obsidian.app/Contents/Resources/icon.icns",
-              "name" : "Obsidian"
             },
             {
-              "bundleIdentifier" : "com.apple.Notes",
-              "iconPath" : "/System/Applications/Notes.app/Contents/Resources/AppIcon.icns",
-              "name" : "Notes"
+              "bundleIdentifier" : "ai.storyteller.lightcraft",
+              "iconPath" : "/Applications/LightCraft.app/Contents/Resources/LightCraft.icns",
+              "name" : "LightCraft"
             },
             {
-              "bundleIdentifier" : "com.apple.Preview",
-              "iconPath" : "/System/Applications/Preview.app/Contents/Resources/AppIcon.icns",
-              "name" : "Preview"
+              "bundleIdentifier" : "ai.storyteller.filmcraft",
+              "iconPath" : "/Applications/FilmCraft.app/Contents/Resources/FilmCraft.icns",
+              "name" : "FilmCraft"
             },
             {
-              "bundleIdentifier" : "com.apple.reminders",
-              "iconPath" : "/System/Applications/Reminders.app/Contents/Resources/AppIcon.icns",
-              "name" : "Reminders"
+              "bundleIdentifier" : "de.heaper.pog",
+              "iconPath" : "/Applications/pog.app/Contents/Resources/icon.icns",
+              "name" : "pog"
             },
-            {
-              "bundleIdentifier" : "doc.md-preview",
-              "iconPath" : "/Applications/Markdown Preview.app/Contents/Resources/AppIcon.icns",
-              "name" : "Markdown Preview"
-            },
-            {
-              "bundleIdentifier" : "ai.storyteller.wordcraft",
-              "iconPath" : "/Applications/WordCraft.app/Contents/Resources/WordCraft.icns",
-              "name" : "WordCraft"
-            },
-            {
-              "bundleIdentifier" : "ai.storyteller.gridcraft",
-              "iconPath" : "/Applications/GridCraft.app/Contents/Resources/GridCraft.icns",
-              "name" : "GridCraft"
-            },
-            {
-              "bundleIdentifier" : "ai.storyteller.deckcraft",
-              "iconPath" : "/Applications/DeckCraft.app/Contents/Resources/DeckCraft.icns",
-              "name" : "DeckCraft"
-            },
-            {
-              "bundleIdentifier" : "com.apple.Numbers",
-              "iconPath" : "/Applications/Numbers Creator Studio.app/Contents/Resources/AppIcon.icns",
-              "name" : "Numbers"
-            },
-            {
-              "bundleIdentifier" : "com.apple.iWork.Keynote",
-              "iconPath" : "/Applications/Keynote.app/Contents/Resources/AppIcon.icns",
-              "name" : "Keynote"
-            },
-            {
-              "bundleIdentifier" : "com.apple.iWork.Pages",
-              "iconPath" : "/Applications/Pages.app/Contents/Resources/AppIcon.icns",
-              "name" : "Pages"
-            }
-          ],
-          "display" : "PA278QV",
-          "id" : "99CE3154-9162-471D-A9DC-5C894F35CF19",
-          "name" : "Notes",
-          "openAppsOnActivation" : false,
-          "shortcut" : "cmd+ctrl+opt+4",
-          "symbolIconName" : "text.document.fill"
-        },
-        {
-          "apps" : [
-            {
-              "bundleIdentifier" : "com.dygmalab.bazecor",
-              "iconPath" : "/Applications/Bazecor.app/Contents/Resources/electron.icns",
-              "name" : "Bazecor"
-            },
-            {
-              "bundleIdentifier" : "com.apple.MobileSMS",
-              "iconPath" : "/System/Applications/Messages.app/Contents/Resources/AppIcon.icns",
-              "name" : "Messages"
-            },
-            {
-              "bundleIdentifier" : "com.apple.iCal",
-              "iconPath" : "/System/Applications/Calendar.app/Contents/Resources/AppIcon.icns",
-              "name" : "Calendar"
-            },
-            {
-              "bundleIdentifier" : "com.apple.AddressBook",
-              "iconPath" : "/System/Applications/Contacts.app/Contents/Resources/Contacts.icns",
-              "name" : "Contacts"
-            },
-            {
-              "bundleIdentifier" : "com.clickup.desktop-app",
-              "iconPath" : "/Applications/ClickUp.app/Contents/Resources/icon.icns",
-              "name" : "ClickUp"
-            },
-            {
-              "bundleIdentifier" : "com.tigervnc.tigervnc",
-              "iconPath" : "/Applications/TigerVNC.app/Contents/Resources/tigervnc.icns",
-              "name" : "TigerVNC"
-            },
-            {
-              "bundleIdentifier" : "com.invoiceninja.app",
-              "iconPath" : "/Applications/Invoice Ninja.app/Contents/Resources/AppIcon.icns",
-              "name" : "Invoice Ninja"
-            },
-            {
-              "bundleIdentifier" : "com.apple.Dictionary",
-              "iconPath" : "/System/Applications/Dictionary.app/Contents/Resources/AppIconLoc.icns",
-              "name" : "Dictionary"
-            }
-          ],
-          "display" : "PA278QV",
-          "id" : "6686D9E1-DF4D-4645-805A-30A4051A71D5",
-          "name" : "Comms",
-          "openAppsOnActivation" : false,
-          "shortcut" : "cmd+ctrl+opt+5",
-          "symbolIconName" : "ellipsis.message.fill"
-        },
-        {
-          "apps" : [
             {
               "bundleIdentifier" : "com.shapr3d.shapr",
               "iconPath" : "/Applications/Shapr3D.app/Contents/Resources/AppIcon.icns",
@@ -360,14 +215,134 @@
               "bundleIdentifier" : "dev.nurb.desktop",
               "iconPath" : "/Users/ed/Applications/nurb.app/Contents/Resources/icon.icns",
               "name" : "nurb"
+            },
+            {
+              "bundleIdentifier" : "com.pancakeslicer.desktop",
+              "iconPath" : "/Applications/PancakeSlicer.app/Contents/Resources/icon.icns",
+              "name" : "PancakeSlicer"
             }
           ],
-          "display" : "PA328QV",
-          "id" : "8B61C7EF-0B35-416F-861D-674667BD7E0E",
-          "name" : "3D",
+          "display" : "PA278QV",
+          "id" : "6EF5BD8F-93B9-4FEE-839A-A43DCDA452BB",
+          "name" : "Design",
           "openAppsOnActivation" : false,
-          "shortcut" : "cmd+ctrl+opt+6",
-          "symbolIconName" : "move.3d"
+          "shortcut" : "cmd+ctrl+3",
+          "symbolIconName" : "cube.transparent.fill"
+        },
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "md.obsidian",
+              "iconPath" : "/Applications/Obsidian.app/Contents/Resources/icon.icns",
+              "name" : "Obsidian"
+            },
+            {
+              "bundleIdentifier" : "com.apple.Notes",
+              "iconPath" : "/System/Applications/Notes.app/Contents/Resources/AppIcon.icns",
+              "name" : "Notes"
+            },
+            {
+              "bundleIdentifier" : "ai.storyteller.wordcraft",
+              "iconPath" : "/Applications/WordCraft.app/Contents/Resources/WordCraft.icns",
+              "name" : "WordCraft"
+            },
+            {
+              "bundleIdentifier" : "ai.storyteller.gridcraft",
+              "iconPath" : "/Applications/GridCraft.app/Contents/Resources/GridCraft.icns",
+              "name" : "GridCraft"
+            },
+            {
+              "bundleIdentifier" : "ai.storyteller.deckcraft",
+              "iconPath" : "/Applications/DeckCraft.app/Contents/Resources/DeckCraft.icns",
+              "name" : "DeckCraft"
+            },
+            {
+              "bundleIdentifier" : "com.apple.Numbers",
+              "iconPath" : "/Applications/Numbers Creator Studio.app/Contents/Resources/AppIcon.icns",
+              "name" : "Numbers"
+            },
+            {
+              "bundleIdentifier" : "com.apple.iWork.Keynote",
+              "iconPath" : "/Applications/Keynote.app/Contents/Resources/AppIcon.icns",
+              "name" : "Keynote"
+            },
+            {
+              "bundleIdentifier" : "com.apple.iWork.Pages",
+              "iconPath" : "/Applications/Pages.app/Contents/Resources/AppIcon.icns",
+              "name" : "Pages"
+            },
+            {
+              "bundleIdentifier" : "com.niklasheer.focal",
+              "iconPath" : "/Applications/Focal.app/Contents/Resources/AppIcon.icns",
+              "name" : "Focal"
+            },
+            {
+              "bundleIdentifier" : "doc.md-preview",
+              "iconPath" : "/Applications/Markdown Preview.app/Contents/Resources/AppIcon.icns",
+              "name" : "Markdown Preview"
+            }
+          ],
+          "display" : "PA278QV",
+          "id" : "99CE3154-9162-471D-A9DC-5C894F35CF19",
+          "name" : "Notes",
+          "openAppsOnActivation" : false,
+          "shortcut" : "cmd+ctrl+4",
+          "symbolIconName" : "text.document.fill"
+        },
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "com.dygmalab.bazecor",
+              "iconPath" : "/Applications/Bazecor.app/Contents/Resources/electron.icns",
+              "name" : "Bazecor"
+            },
+            {
+              "bundleIdentifier" : "com.apple.MobileSMS",
+              "iconPath" : "/System/Applications/Messages.app/Contents/Resources/AppIcon.icns",
+              "name" : "Messages"
+            },
+            {
+              "bundleIdentifier" : "com.apple.iCal",
+              "iconPath" : "/System/Applications/Calendar.app/Contents/Resources/AppIcon.icns",
+              "name" : "Calendar"
+            },
+            {
+              "bundleIdentifier" : "com.apple.AddressBook",
+              "iconPath" : "/System/Applications/Contacts.app/Contents/Resources/Contacts.icns",
+              "name" : "Contacts"
+            },
+            {
+              "bundleIdentifier" : "com.tigervnc.tigervnc",
+              "iconPath" : "/Applications/TigerVNC.app/Contents/Resources/tigervnc.icns",
+              "name" : "TigerVNC"
+            },
+            {
+              "bundleIdentifier" : "com.invoiceninja.app",
+              "iconPath" : "/Applications/Invoice Ninja.app/Contents/Resources/AppIcon.icns",
+              "name" : "Invoice Ninja"
+            },
+            {
+              "bundleIdentifier" : "com.apple.Dictionary",
+              "iconPath" : "/System/Applications/Dictionary.app/Contents/Resources/AppIconLoc.icns",
+              "name" : "Dictionary"
+            },
+            {
+              "bundleIdentifier" : "com.apple.reminders",
+              "iconPath" : "/System/Applications/Reminders.app/Contents/Resources/AppIcon.icns",
+              "name" : "Reminders"
+            },
+            {
+              "bundleIdentifier" : "com.clickup.desktop-app",
+              "iconPath" : "/Applications/ClickUp.app/Contents/Resources/icon.icns",
+              "name" : "ClickUp"
+            }
+          ],
+          "display" : "PA278QV",
+          "id" : "6686D9E1-DF4D-4645-805A-30A4051A71D5",
+          "name" : "Comms",
+          "openAppsOnActivation" : false,
+          "shortcut" : "cmd+ctrl+5",
+          "symbolIconName" : "ellipsis.message.fill"
         }
       ]
     }
