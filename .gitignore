@@ -36,6 +36,7 @@ karabiner/automatic_backups/
 
 ### Raycast Extensions ###
 config/raycast/extensions/
+*.rayconfig
 
 ### REPOS ###
 repos/work.list
