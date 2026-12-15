@@ -30,17 +30,7 @@
               "bundleIdentifier" : "com.ardia.browser",
               "iconPath" : "/Applications/Ardia.app/Contents/Resources/AppIcon.icns",
               "name" : "Ardia"
-            }
-          ],
-          "display" : "PA278QV",
-          "id" : "F2FF6C29-DB21-4FE1-BD75-CA0AEA36586C",
-          "name" : "HQ",
-          "openAppsOnActivation" : false,
-          "shortcut" : "cmd+ctrl+1",
-          "symbolIconName" : "bolt.horizontal.fill"
-        },
-        {
-          "apps" : [
+            },
             {
               "bundleIdentifier" : "dev.zed.Zed",
               "iconPath" : "/Applications/Zed.app/Contents/Resources/Zed.icns",
@@ -98,11 +88,11 @@
             }
           ],
           "display" : "PA278QV",
-          "id" : "2CA1D1D5-0B95-4A17-8191-1DC68C7F1AD6",
-          "name" : "Code",
+          "id" : "F2FF6C29-DB21-4FE1-BD75-CA0AEA36586C",
+          "name" : "HQ",
           "openAppsOnActivation" : false,
-          "shortcut" : "cmd+ctrl+2",
-          "symbolIconName" : "apple.terminal.fill"
+          "shortcut" : "cmd+ctrl+1",
+          "symbolIconName" : "bolt.horizontal.fill"
         },
         {
           "apps" : [
@@ -226,7 +216,7 @@
           "id" : "6EF5BD8F-93B9-4FEE-839A-A43DCDA452BB",
           "name" : "Design",
           "openAppsOnActivation" : false,
-          "shortcut" : "cmd+ctrl+3",
+          "shortcut" : "cmd+ctrl+2",
           "symbolIconName" : "cube.transparent.fill"
         },
         {
@@ -257,40 +247,10 @@
               "name" : "DeckCraft"
             },
             {
-              "bundleIdentifier" : "com.apple.Numbers",
-              "iconPath" : "/Applications/Numbers Creator Studio.app/Contents/Resources/AppIcon.icns",
-              "name" : "Numbers"
-            },
-            {
-              "bundleIdentifier" : "com.apple.iWork.Keynote",
-              "iconPath" : "/Applications/Keynote.app/Contents/Resources/AppIcon.icns",
-              "name" : "Keynote"
-            },
-            {
-              "bundleIdentifier" : "com.apple.iWork.Pages",
-              "iconPath" : "/Applications/Pages.app/Contents/Resources/AppIcon.icns",
-              "name" : "Pages"
-            },
-            {
               "bundleIdentifier" : "com.niklasheer.focal",
               "iconPath" : "/Applications/Focal.app/Contents/Resources/AppIcon.icns",
               "name" : "Focal"
             },
-            {
-              "bundleIdentifier" : "doc.md-preview",
-              "iconPath" : "/Applications/Markdown Preview.app/Contents/Resources/AppIcon.icns",
-              "name" : "Markdown Preview"
-            }
-          ],
-          "display" : "PA278QV",
-          "id" : "99CE3154-9162-471D-A9DC-5C894F35CF19",
-          "name" : "Notes",
-          "openAppsOnActivation" : false,
-          "shortcut" : "cmd+ctrl+4",
-          "symbolIconName" : "text.document.fill"
-        },
-        {
-          "apps" : [
             {
               "bundleIdentifier" : "com.dygmalab.bazecor",
               "iconPath" : "/Applications/Bazecor.app/Contents/Resources/electron.icns",
@@ -330,19 +290,14 @@
               "bundleIdentifier" : "com.apple.reminders",
               "iconPath" : "/System/Applications/Reminders.app/Contents/Resources/AppIcon.icns",
               "name" : "Reminders"
-            },
-            {
-              "bundleIdentifier" : "com.clickup.desktop-app",
-              "iconPath" : "/Applications/ClickUp.app/Contents/Resources/icon.icns",
-              "name" : "ClickUp"
             }
           ],
           "display" : "PA278QV",
-          "id" : "6686D9E1-DF4D-4645-805A-30A4051A71D5",
-          "name" : "Comms",
+          "id" : "99CE3154-9162-471D-A9DC-5C894F35CF19",
+          "name" : "GTD",
           "openAppsOnActivation" : false,
-          "shortcut" : "cmd+ctrl+5",
-          "symbolIconName" : "ellipsis.message.fill"
+          "shortcut" : "cmd+ctrl+3",
+          "symbolIconName" : "checkmark.rectangle.stack.fill"
         }
       ]
     }

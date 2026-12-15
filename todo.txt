@@ -1,6 +1,6 @@
 2026-10-14 Explore portable dotfiles install for Docker containers and remote SSH hosts +dotfiles issue:https://github.com/edheltzel/dotfiles/issues/62
 2026-10-14 Investigate reproducible package versions without a bespoke lockfile +dotfiles issue:https://github.com/edheltzel/dotfiles/issues/61
-2026-10-14 One-command drift control (doctor/sync) across brew, stow, and language manifests +dotfiles issue:https://github.com/edheltzel/dotfiles/issues/60
+2026-10-14 One-command drift control (doctor/sync) across brew, stow, and language manifests +dotfiles issue:https://github.com/edheltzel/dotfiles/issues/60 status:in-progress
 2026-10-19 Migrate Empryo global config into dots/.empryo +.dotfiles note:/Users/ed/.dotfiles/.agents/atlas/plans/migrate-empryo-global-config.md
 x 2026-10-23 2026-10-23 Add kitty tuxedo split shortcut, scrollback search, and fix leader tab collision +.dotfiles
 x 2026-10-23 2026-10-23 Fix kitty Shift+Enter newline for Empryo +.dotfiles
@@ -26,3 +26,7 @@ x 2026-11-17 2026-11-17 Label Rex Empryo launcher tabs and panes with DNA icon +
 x 2026-11-17 Remove duplicate Rex cmd-comma chords; retain comma settings and Shift-Z zoom; verified live keymap and unchanged Alt bindings +.dotfiles
 x 2026-11-27 2026-11-27 Fix Rex keymap config loading and restore popup action registration +.dotfiles report:config/AGENTS.md
 2026-11-27 Diagnose Neovim Alt+Shift+J/K through Rex terminal input; config load repaired, modifier behavior unverified +.dotfiles
+x 2026-12-15 2026-12-15 Fold neovim and zsh into config, retire readinglist and tern, untrack agent docs +dotfiles report:git:b665ff82 status:done
+x 2026-12-15 2026-12-15 Re-review dotfiles cleanup fixes R1-R3 on mito/dotfiles-cleanup-2; independent PASS, integrated locally on WIP +dotfiles report:git:3232a824b5568ff3b5ac1d5978f3e311e2ae9241 status:done
+2026-12-15 Re-clone dotfiles on other machines after 2026-12-15 history rewrite (do not pull old clones) +dotfiles
+x 2026-12-15 2026-12-15 Decide whether to drop tracked gh extension binaries (~208MB history) +dotfiles status:done

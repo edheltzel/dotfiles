@@ -17,8 +17,6 @@ NetrwTreeListing*
 config/.config/nvim/lazy-lock.json
 config/.config/nvim/.agents/*
 config/.config/nvim/.claude/*
-
-### LazyVim ###
 tt.*
 .tests
 doc/tags
@@ -42,8 +40,9 @@ config/raycast/extensions/
 local/.local/share/gh/extensions/
 
 ### REPOS ###
-repos/work.list
+repos/rdm.list
 repos/playground.list
+repos/gat.list
 
 ### BACKUPS ###
 *.bak
@@ -79,7 +78,6 @@ banks/
 /.empryo/*/**
 AGENTS.md
 CLAUDE.md
-
 
 ### Herdr ###
 config/.config/herdr/plugins/github/
