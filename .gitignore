@@ -38,6 +38,9 @@ karabiner/automatic_backups/
 config/raycast/extensions/
 *.rayconfig
 
+### gh extensions (reinstall with gh extension install) ###
+local/.local/share/gh/extensions/
+
 ### REPOS ###
 repos/work.list
 repos/playground.list
