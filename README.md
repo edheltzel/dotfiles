@@ -216,7 +216,7 @@ No git hooks are installed: commit straight to `master` from git, LazyGit, or gr
 
 ## Stow Packages
 
-The package list is `stow_packages` in the `justfile`: `dots git fish zsh config neovim local readinglist`.
+The package list is `stow_packages` in the `justfile`: `dots git fish config local`.
 
 - **dots** (`dots/`) - misc dotfiles that live directly in `$HOME`: `.npmrc`, `.tmux.conf`, `.biome.json`, `.tigrc`, `.gitnow`, `.profile`, etc. Also owns `.stow-global-ignore`, the shared ignore list used by every package without its own. `.empryo/` holds the global Empryo config; `config.json` is copied rather than symlinked, and `just capture-empryo` copies the live file back into the repo.
 
@@ -242,7 +242,7 @@ The package list is `stow_packages` in the `justfile`: `dots git fish zsh config
     args = "update"
     ```
 
-- **zsh** (`zsh/`) - near-identical mirror of the Fish config for Zsh compatibility. XDG-compliant (`ZDOTDIR=~/.config/zsh`).
+- **zsh** (`config/.config/zsh/`, bootstrap `dots/.zshenv`) - near-identical mirror of the Fish config for Zsh compatibility. XDG-compliant: `~/.zshenv` (from `dots`) sets `ZDOTDIR=~/.config/zsh`.
   - **Plugin manager**: [Antidote](https://getantidote.github.io/), plugins in `.zsh_plugins.txt`: `zsh-autosuggestions`, `fast-syntax-highlighting`, `zsh-abbr`, `zsh-history-substring-search`, `zsh-autopair`, `zsh-completions`.
   - **Modular**: `.zshrc.d/` numbered files load in order (`01-paths` through `12-lazy-zoxide`), mirroring Fish's `conf.d/`.
   - **Lazy-loading**: FNM, rbenv, and zoxide load on first use.
@@ -256,11 +256,10 @@ The package list is `stow_packages` in the `justfile`: `dots git fish zsh config
   - **Keyboard**: `leaderkey` (current) and `karabiner` (legacy TypeScript config, see [its README](./config/.config/karabiner/README.md)).
   - **Editors**: `zed` (Vim mode), kept for occasional use.
 
-- **neovim** (`neovim/`) - [NEO.ED](https://github.com/edheltzel/neoed), my LazyVim-based config and primary editor. Stow symlinks `~/.config/nvim` to `neovim/.config/nvim/`. See [its README](./neovim/.config/nvim/README.md) for the full story; highlights: Vite+ formatting and linting (Oxfmt/Oxlint), Eldritch colorscheme, AI integration (Claude Code, OpenCode, Pi), multi-language support.
+- **neovim** (`config/.config/nvim/`) - [NEO.ED](https://github.com/edheltzel/neoed), my LazyVim-based config and primary editor. Stow symlinks `~/.config/nvim` to `config/.config/nvim/`. See [its README](./config/.config/nvim/README.md) for the full story; highlights: Vite+ formatting and linting (Oxfmt/Oxlint), Eldritch colorscheme, AI integration (Claude Code, OpenCode, Pi), multi-language support.
 
 - **local** (`local/`) - `~/.local`: `bin/` scripts (`chshell`, `update-wezterm-nightly`), cspell dictionaries, keyboard/mouse layout backups, and GitHub CLI extensions (`gh-board`, `gh-changelog`, `gh-dash`, `gh-enhance`, `gh-markdown-preview`, `gh-stack`). Repo screenshots in `__repoImages/` are excluded from stow.
 
-- **readinglist** (`readinglist/`) - saves new Safari Reading List items as source notes in the FieldNotes Obsidian vault. Stows `~/.local/bin/rl2notes`; `just readinglist` (also run by `bootstrap`) generates and loads the `com.ed.readinglist-notes` LaunchAgent. Homebrew Python needs Full Disk Access, re-granted after each Python upgrade. Details in `readinglist/AGENTS.md`.
 
 ## Scripts
 

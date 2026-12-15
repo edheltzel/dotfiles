@@ -14,9 +14,9 @@ config/.config/jj/repos/
 
 ### Neovim ###
 NetrwTreeListing*
-neovim/.config/nvim/lazy-lock.json
-neovim/.config/nvim/.agents/*
-neovim/.config/nvim/.claude/*
+config/.config/nvim/lazy-lock.json
+config/.config/nvim/.agents/*
+config/.config/nvim/.claude/*
 
 ### LazyVim ###
 tt.*
@@ -72,6 +72,8 @@ banks/
 
 ### Empryo ###
 /.empryo/*/**
+AGENTS.md
+CLAUDE.md
 
 
 ### Herdr ###

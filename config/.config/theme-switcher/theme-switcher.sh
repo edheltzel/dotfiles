@@ -400,7 +400,7 @@ update_neovim() {
     return
   fi
 
-  local config_file="$DOTFILES/neovim/.config/nvim/lua/plugins/ui/colorscheme.lua"
+  local config_file="$DOTFILES/config/.config/nvim/lua/plugins/ui/colorscheme.lua"
 
   sed -i '' "s/colorscheme = \".*\"/colorscheme = \"$nvim_theme\"/" "$config_file"
   UPDATED_APPS+=("Neovim → $nvim_theme")

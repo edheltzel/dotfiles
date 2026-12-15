@@ -2,7 +2,7 @@
 
 set shell := ["bash", "-cu"]
 
-stow_packages := "dots git fish zsh config neovim local readinglist"
+stow_packages := "dots git fish config local"
 
 yellow := '\033[33m'
 green := '\033[32m'
@@ -66,15 +66,14 @@ herdr-app:
 # Restow all dotfiles packages
 update:
     @bash scripts/link-herdr-app.sh
+    @mkdir -p ~/.config/zsh
+    @rm -f ~/.config/zsh/.zcompdump*
     @mkdir -p ~/.empryo/.empryo ~/.empryo/orchestrations
     @test -e ~/.empryo/config.json || { cp dots/.empryo/config.json ~/.empryo/config.json && chmod 600 ~/.empryo/config.json; }
     @failed=""; \
     for pkg in {{stow_packages}}; do \
         if [ "$pkg" = "fish" ]; then \
             rm -f ~/.config/fish/conf.d/brew.fish ~/.config/fish/conf.d/fish-ssh-agent.fish; \
-        fi; \
-        if [ "$pkg" = "zsh" ]; then \
-            rm -f ~/.config/zsh/.zcompdump*; \
         fi; \
         bash scripts/relink-replaced.sh $pkg; \
         stow --restow $pkg || failed="$failed $pkg"; \
@@ -91,11 +90,6 @@ delete:
         stow --delete $pkg; \
     done
     @printf "{{white}}Dotfiles zapped! ⚡️{{clr}}\n"
-
-# Install the Safari Reading List -> FieldNotes LaunchAgent (stow + launchctl, idempotent)
-readinglist:
-    @stow --restow readinglist
-    @./readinglist/readinglist.sh
 
 # Copy the live Empryo config back into the repo. config.json is seed-copy, not a
 capture-empryo:

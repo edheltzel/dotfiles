@@ -10,6 +10,8 @@ AGENTS.md
 .config/raycast/extensions
 .config/opencode/README.md
 ^/\.config/herdr-app(/|$)
+# Template only; secrets.zsh is gitignored and local.
+^/\.config/zsh/secrets\.zsh\.example$
 # herdr rewrites these on every run; a stale copy here blocks `stow --restow`.
 ^/\.config/herdr/(session\.json|session-history\.json|release-notes\.json|\.plugins\.lock|herdr\.sock\.agent)$
 ^/\.config/herdr/session-snapshots(/|$)

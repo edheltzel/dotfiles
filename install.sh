@@ -7,7 +7,7 @@
 #
 # Subcommands:
 #   bootstrap     Full machine provision (Xcode CLT, Homebrew, packages,
-#                 Stow, duti, macOS prefs, git config, Reading List agent,
+#                 Stow, duti, macOS prefs, git config,
 #                 fish as default)
 #   link          Symlink dotfiles only (GNU Stow, idempotent)
 #   help          Show this help (default when no subcommand given)
@@ -38,7 +38,7 @@ readonly DOTFILES_DIR="${DOTFILES_DIR:-$HOME/.dotfiles}"
 readonly PROJECTS_DIR="${PROJECTS_DIR:-$HOME/Developer}"
 
 # Keep in sync with justfile:stow_packages
-readonly STOW_PACKAGES=(dots git fish zsh config neovim local readinglist)
+readonly STOW_PACKAGES=(dots git fish config local)
 
 # Flag defaults
 SKIP_CONFIRM=0
@@ -113,8 +113,8 @@ _run_stow() {
   local mode="$1"
   shift
   # Pre-create runtime dirs so stow links files inside, not the whole dir.
-  # ~/.empryo and ~/.config/rex stay real directories: only their tracked files are linked.
-  mkdir -p "$HOME/.empryo/.empryo" "$HOME/.empryo/orchestrations" "$HOME/.config/rex"
+  # ~/.empryo, ~/.config/rex and ~/.config/zsh (history, completion dump) stay real directories: only their tracked files are linked.
+  mkdir -p "$HOME/.empryo/.empryo" "$HOME/.empryo/orchestrations" "$HOME/.config/rex" "$HOME/.config/zsh"
   # config.json is seed-copy, not a symlink: Empryo replaces a symlinked config on write.
   if [ ! -e "$HOME/.empryo/config.json" ]; then
     cp "$SCRIPT_DIR/dots/.empryo/config.json" "$HOME/.empryo/config.json"
@@ -156,7 +156,6 @@ Subcommands:
                   - macOS system preferences
                   - File type associations (duti)
                   - Machine-specific git config
-                  - Safari Reading List -> FieldNotes LaunchAgent
                   - Fish as default shell (optional)
                   - Empryo (skipped when already installed)
 
@@ -241,11 +240,6 @@ cmd_bootstrap() {
   (cd "$SCRIPT_DIR/git" && . ./git.sh)
 
   install_empryo
-
-  # Executed, not sourced: set -e is ignored inside a `||` subshell, and this
-  # step is optional (it needs Full Disk Access), so failure only warns.
-  "$SCRIPT_DIR/readinglist/readinglist.sh" ||
-    warning "Reading List agent not loaded. Grant Full Disk Access, then run: just readinglist"
 
   # Fish as default shell — irreversible per-user preference, own prompt
   if command -v fish >/dev/null 2>&1; then
