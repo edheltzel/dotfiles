@@ -1,4 +1,4 @@
--- Workflow popups use the alt+, leader.
+-- Workflow popups use the alt+, leader.j
 rex.bind("alt+,>shift+a", "empryo")
 rex.bind("alt+,>shift+g", "popup_lazygit")
 rex.bind("alt+,>shift+d", "popup_dash")

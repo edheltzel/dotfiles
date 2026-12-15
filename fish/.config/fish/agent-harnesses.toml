@@ -69,13 +69,6 @@ version = "omp"
 args = "update --force"
 
 [[harness]]
-label = "Plannotator"
-color = "7494D7"
-binary = "bash"
-installed = "plannotator"
-args = ["-o", "pipefail", "-c", "curl -fsSL https://plannotator.ai/install.sh | bash"]
-
-[[harness]]
 label = "Cursor Agent"
 color = "D47497"
 binary = "cursor-agent"

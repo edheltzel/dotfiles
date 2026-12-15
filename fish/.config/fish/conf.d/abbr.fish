@@ -96,10 +96,8 @@ if status is-interactive
     abbr --add cgs 'codegraph sync'
     abbr --add cgi 'codegraph init'
     abbr --add cgii 'codegraph index'
-    abbr --add nm no-mistakes
 
     # Git
-    abbr --add th treehouse
     abbr --add lw lazyworktree
     abbr --add lg lazygit
 

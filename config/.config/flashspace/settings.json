@@ -20,6 +20,7 @@
   "enableSwipeGestures" : true,
   "enableWorkspaceSwitcher" : false,
   "enableWorkspaceTransitions" : false,
+  "floatTheFocusedApp" : "cmd+ctrl+f",
   "floatingApps" : [
     {
       "bundleIdentifier" : "dev.kdrag0n.MacVirt",
@@ -27,20 +28,45 @@
       "name" : "OrbStack"
     },
     {
+      "bundleIdentifier" : "com.vorssaint.utils",
+      "iconPath" : "/Applications/Vorssaint.app/Contents/Resources/AppIcon.icns",
+      "name" : "Vorssaint"
+    },
+    {
       "bundleIdentifier" : "com.raycast.macos",
       "iconPath" : "/Applications/Raycast.app/Contents/Resources/production-appicon.icns",
       "name" : "Raycast"
     },
     {
-      "bundleIdentifier" : "com.vorssaint.utils",
-      "iconPath" : "/Applications/Vorssaint.app/Contents/Resources/AppIcon.icns",
-      "name" : "Vorssaint"
+      "bundleIdentifier" : "com.apple.Preview",
+      "iconPath" : "/System/Applications/Preview.app/Contents/Resources/AppIcon.icns",
+      "name" : "Preview"
+    },
+    {
+      "bundleIdentifier" : "cc.ffitch.shottr",
+      "iconPath" : "/Applications/Shottr.app/Contents/Resources/AppIcon.icns",
+      "name" : "Shottr"
+    },
+    {
+      "bundleIdentifier" : "com.bettershot.app",
+      "iconPath" : "/Applications/BetterShot.app/Contents/Resources/AppIcon.icns",
+      "name" : "BetterShot"
+    },
+    {
+      "bundleIdentifier" : "ai.storyteller.artcraft-launcher",
+      "iconPath" : "/Applications/ArtCraft Launcher.app/Contents/Resources/ArtCraft Launcher.icns",
+      "name" : "ArtCraft Launcher"
+    },
+    {
+      "bundleIdentifier" : "com.fayazahmed.Screendrop",
+      "iconPath" : "/Applications/Screendrop.app/Contents/Resources/Screendrop.icns",
+      "name" : "Screendrop"
     }
   ],
   "focusFrontmostWindow" : false,
-  "focusNextWorkspaceApp" : "ctrl+opt+shift+a",
-  "focusNextWorkspaceWindow" : "cmd+ctrl+]",
-  "focusPreviousWorkspaceWindow" : "cmd+ctrl+[",
+  "focusNextWorkspaceApp" : "cmd+ctrl+shift+\\",
+  "focusNextWorkspaceWindow" : "cmd+ctrl+shift+]",
+  "focusPreviousWorkspaceWindow" : "cmd+ctrl+shift+[",
   "keepUnassignedAppsOnSwitch" : false,
   "loopWorkspaces" : true,
   "loopWorkspacesOnAllDisplays" : false,
@@ -68,7 +94,7 @@
   "showMenuBarIcon" : true,
   "showMenuBarTitle" : true,
   "showRecentWorkspaceWhenActivatedTwice" : true,
-  "showSpaceControl" : "ctrl+opt+shift+`",
+  "showSpaceControl" : "cmd+ctrl+shift+`",
   "showWorkspaceSwitcher" : "opt+tab",
   "skipEmptyWorkspacesOnSwitch" : false,
   "spaceControlCurrentDisplayWorkspaces" : false,
@@ -84,12 +110,11 @@
   "swipeThreshold" : 0.2,
   "swipeUp3FingerAction" : "none",
   "swipeUp4FingerAction" : "none",
-  "switchToNextWorkspace" : "ctrl+opt+shift+u",
-  "switchToPreviousWorkspace" : "ctrl+opt+shift+i",
+  "switchToNextWorkspace" : "cmd+ctrl+shift+i",
+  "switchToPreviousWorkspace" : "cmd+ctrl+shift+u",
   "switchWorkspaceOnCursorScreen" : false,
   "switchWorkspaceWhenPipCloses" : true,
-  "toggleFlashSpace" : "ctrl+opt+shift+f6",
-  "unfloatTheFocusedApp" : "ctrl+opt+shift+f",
+  "unfloatTheFocusedApp" : "cmd+ctrl+shift+f",
   "workspaceSwitcherCurrentDisplayWorkspaces" : true,
   "workspaceSwitcherShowScreenshots" : true,
   "workspaceSwitcherSortByLastActivation" : false,

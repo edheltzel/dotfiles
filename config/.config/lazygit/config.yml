@@ -7,28 +7,27 @@ git:
 gui:
   theme:
     activeBorderColor:
-      - "#fabd2f"
+      - "#1e66f5"
       - bold
     inactiveBorderColor:
-      - "#928374"
+      - "#6c6f85"
     searchingActiveBorderColor:
-      - "#fabd2f"
-      - bold
+      - "#df8e1d"
     optionsTextColor:
-      - "#83a598"
+      - "#1e66f5"
     selectedLineBgColor:
-      - "#504945"
+      - "#ccd0da"
     inactiveViewSelectedLineBgColor:
-      - bold
+      - "#9ca0b0"
     cherryPickedCommitFgColor:
-      - "#d3869b"
+      - "#1e66f5"
     cherryPickedCommitBgColor:
-      - "#458588"
+      - "#bcc0cc"
     markedBaseCommitFgColor:
-      - "#458588"
+      - "#1e66f5"
     markedBaseCommitBgColor:
-      - "#fabd2f"
+      - "#df8e1d"
     unstagedChangesColor:
-      - "#fb4934"
+      - "#d20f39"
     defaultFgColor:
-      - "#ebdbb2"
+      - "#4c4f69"

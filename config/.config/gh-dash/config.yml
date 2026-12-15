@@ -96,19 +96,19 @@ keybindings:
 theme:
   colors:
     text:
-      primary: "#ebdbb2"
-      secondary: "#fabd2f"
-      inverted: "#282828"
-      faint: "#928374"
-      warning: "#d79921"
-      success: "#b8bb26"
-      error: "#fb4934"
+      primary: "#4c4f69"
+      secondary: "#8839ef"
+      inverted: "#eff1f5"
+      faint: "#8c8fa1"
+      warning: "#df8e1d"
+      success: "#40a02b"
+      error: "#d20f39"
     background:
-      selected: "#3c3836"
+      selected: "#ccd0da"
     border:
-      primary: "#fabd2f"
-      secondary: "#928374"
-      faint: "#32302f"
+      primary: "#8839ef"
+      secondary: "#8c8fa1"
+      faint: "#dce0e8"
   ui:
     sectionsShowCount: true
     table:
