@@ -40,7 +40,7 @@ stow pkg="":
             mkdir -p ~/.empryo/.empryo ~/.empryo/orchestrations; \
             test -e ~/.empryo/config.json || { cp dots/.empryo/config.json ~/.empryo/config.json && chmod 600 ~/.empryo/config.json; }; \
         fi; \
-        if [ "{{pkg}}" = "config" ]; then bash scripts/link-herdr-app.sh || exit 1; fi; \
+        if [ "{{pkg}}" = "config" ]; then mkdir -p ~/.config/zsh; bash scripts/link-herdr-app.sh || exit 1; fi; \
         bash scripts/relink-replaced.sh {{pkg}}; \
         stow {{pkg}}; \
         echo "{{pkg}} stowed successfully"; \

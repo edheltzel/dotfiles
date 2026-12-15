@@ -48,6 +48,7 @@ repos/playground.list
 ### PRIVATE ###
 private/ssh/
 fish/.config/fish/conf.d/secrets.fish
+config/.config/zsh/secrets.zsh
 .gitsecret/keys/random_seed
 !*.secret
 gha-creds-*.json
