@@ -151,7 +151,7 @@ Subcommands:
   bootstrap     Full machine provision:
                   - Xcode Command Line Tools
                   - Homebrew + Brewfile bundle
-                  - Language package managers (FNM, pipx, rbenv, rustup, Bun)
+                  - Language package managers (Vite+, pipx, rbenv, rustup, Bun)
                   - GNU Stow symlinks for all dotfiles packages
                   - macOS system preferences
                   - File type associations (duti)

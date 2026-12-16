@@ -29,24 +29,17 @@ install_brew_packages() {
   success "Finished installing Homebrew packages."
 }
 
-# Install Node with FNM and set latest LTS as default, then install npm packages
+# Install Node with Vite+ and set latest LTS as default, then install npm packages
 install_node_packages() {
-  # Install FNM
-  if ! command -v fnm &>/dev/null; then
-    substep_info "Installing FNM..."
-    curl -fsSL https://fnm.vercel.app/install | bash
-    eval "$(fnm env --use-on-cd)" # needed to install npm packages - already set for Fish
-    substep_success "FNM installed."
+  if ! command -v vp &>/dev/null; then
+    substep_info "Installing Vite+..."
+    curl -fsSL https://vite.plus | bash
+    export PATH="$HOME/.vite-plus/bin:$PATH"
+    substep_success "Vite+ installed."
   fi
 
-  # Install latest LTS version of Node with FNM and set as default
-  if ! fnm use --lts &>/dev/null; then
-    info "Installing latest LTS version of Node..."
-    fnm install --lts
-    fnm alias lts-latest default
-    fnm use default
-    substep_success "Node LTS installed and set as default for FNM."
-  fi
+  info "Setting Node LTS as the Vite+ default..."
+  vp env default lts
 
   # Install NPM packages
   info "Installing NPM packages..."
@@ -223,7 +216,7 @@ Actions:
 
 Targets:
   brew    Homebrew packages from Brewfile
-  node    Node (FNM) + NPM packages from node_packages.txt
+  node    Node (Vite+) + NPM packages from node_packages.txt
   bun     Bun global packages from bun_packages.txt
   pnpm    pnpm global packages from pnpm_packages.txt
   ruby    Ruby (rbenv) + gems from ruby_packages.txt

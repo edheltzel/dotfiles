@@ -1,13 +1,9 @@
 [git]
 pull_predefined = false
 repos = [
-  "~/Developer/Contributions/HerdrTUI/",
-  "~/Developer/AI/Skills/Beagle/",
   "~/Developer/AI/Skills/claude-cybersecurity/",
   "~/Developer/AI/Skills/claude-seo/",
-  "~/Developer/AI/Skills/claude-obsidian/",
   "~/Developer/AI/Skills/MattPocock/",
-  "~/Developer/AI/Skills/CompoundEngineering/",
   "~/Developer/AI/Skills/DoxFramework/",
 ]
 # Custom commands

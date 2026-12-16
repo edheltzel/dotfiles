@@ -167,7 +167,7 @@ Since we have a bad habit of forgetting things - see [Troubleshooting](#troubles
    - `aup` updates the AI agent harnesses listed in `fish/.config/fish/agent-harnesses.toml`
 6. Optional DX and nice to haves:
    - Disable Gatekeeper when installing apps: `sudo spctl --master-disable` (see `macos/03-security.sh`)
-   - Node auto-switching is lazy-loaded; `fnm env --use-on-cd` runs on the first `node`/`npm` call
+   - Node comes from [Vite+](https://viteplus.dev) shims in `~/.vite-plus/bin`, which switch versions per project
 7. Wallpapers live in `~/.wallpapers/`, which has its own [repo](https://github.com/edheltzel/wallpapers). [Raycast](https://www.raycast.com/) uses that directory to set wallpapers.
 
 ## The Nitty Gritty
@@ -192,7 +192,7 @@ capture-empryo  Copy the live ~/.empryo/config.json back into the repo
 
 `just install` calls `./install.sh bootstrap`. The unified installer has two primary subcommands:
 
-- `./install.sh bootstrap` - provision a new machine: Xcode CLT, Homebrew + Brewfile, language package managers (FNM, rbenv, rustup, Bun), Stow, duti, macOS prefs, git config, Empryo, optional fish as default shell.
+- `./install.sh bootstrap` - provision a new machine: Xcode CLT, Homebrew + Brewfile, language package managers (Vite+, rbenv, rustup, Bun), Stow, duti, macOS prefs, git config, Empryo, optional fish as default shell.
 - `./install.sh link` - symlink dotfiles only (idempotent). Use this when the machine is already set up.
 
 Flags for `bootstrap`: `-y`/`--yes` (skip prompts), `--no-packages` (skip Homebrew bundle and language package managers), `--no-macos` (skip system preferences). Run `./install.sh help` for full usage.
@@ -225,7 +225,7 @@ The package list is `stow_packages` in the `justfile`: `dots git fish config loc
 - **fish** (`fish/`) - primary shell, XDG-compliant so `$HOME` stays clean (XDG vars are set in `conf.d/paths.fish`).
   - **Prompt**: `FISH_PROMPT` in `config.fish` selects the prompt engine. Starship is the default; the config is `config/.config/starship.toml`.
   - **Secrets**: API keys live in `conf.d/secrets.fish` (gitignored). Create it from the template: `cp fish/.config/fish/conf.d/secrets.fish.example fish/.config/fish/conf.d/secrets.fish`. Used by the `claude-models` function among others.
-  - **Lazy-loading**: heavy tools initialize on first use. `config.fish` defines wrapper functions for `node`/`npm`/`npx` (FNM) and `ruby`/`gem`/`bundle`/`rake`/`irb` (rbenv) that init the tool once, erase themselves, and delegate. `conf.d/zoxide.fish` wraps `z`/`zi` with a persistent wrapper (zoxide is initialized with `--no-cmd` so it does not overwrite the wrapper) that runs `__list_dir` after each jump. `npx` delegates to `bunx`.
+  - **Lazy-loading**: heavy tools initialize on first use. `config.fish` defines wrapper functions for `ruby`/`gem`/`bundle`/`rake`/`irb` (rbenv) that init the tool once, erase themselves, and delegate. `conf.d/zoxide.fish` wraps `z`/`zi` with a persistent wrapper (zoxide is initialized with `--no-cmd` so it does not overwrite the wrapper) that runs `__list_dir` after each jump. `npx` delegates to `bunx`.
   - **Shared directory listing**: `functions/__list_dir.fish` holds the single set of `eza` flags used after every directory change. `cd`, `z`, and `zi` all call it.
   - **Abbreviations, not aliases**: `conf.d/abbr.fish`. Run `abbr` to list them. Multi-step commands live in `functions/`.
   - **Plugins**: managed by [Fisher](https://github.com/jorgebucaran/fisher), listed in `fish_plugins`.
@@ -245,7 +245,7 @@ The package list is `stow_packages` in the `justfile`: `dots git fish config loc
 - **zsh** (`config/.config/zsh/`, bootstrap `dots/.zshenv`) - near-identical mirror of the Fish config for Zsh compatibility. XDG-compliant: `~/.zshenv` (from `dots`) sets `ZDOTDIR=~/.config/zsh`.
   - **Plugin manager**: [Antidote](https://getantidote.github.io/), plugins in `.zsh_plugins.txt`: `zsh-autosuggestions`, `fast-syntax-highlighting`, `zsh-abbr`, `zsh-history-substring-search`, `zsh-autopair`, `zsh-completions`.
   - **Modular**: `.zshrc.d/` numbered files load in order (`01-paths` through `12-lazy-zoxide`), mirroring Fish's `conf.d/`.
-  - **Lazy-loading**: FNM, rbenv, and zoxide load on first use.
+  - **Lazy-loading**: rbenv and zoxide load on first use. Node comes from Vite+ shims (`10-node.zsh`).
   - **Secrets**: `secrets.zsh` (gitignored), copy from `secrets.zsh.example`.
   - **Prompt**: `ZSH_PROMPT` (set in `secrets.zsh`), Starship by default.
   - **Functions**: 30+ autoloaded functions in `functions/`, the same set as Fish (`theme`, `reload`, `flashEthernet`, ...). Custom completions in `completions/`.
@@ -318,17 +318,18 @@ curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fi
 </details>
 
 <details>
-  <summary>Node Development: FNM</summary>
+  <summary>Node Development: Vite+</summary>
 
-Node version switching uses [fnm](https://github.com/Schniz/fnm), which honors both `.nvmrc` and `.node-version` files.
+Node version switching uses [Vite+](https://viteplus.dev) (`vp env`). Its shims in `~/.vite-plus/bin` sit first on PATH and resolve the Node version per project from `.node-version`, `.nvmrc`, or `engines`.
 
-If not already installed from the Brewfile:
+If not already installed by bootstrap:
 
 ```shell
-brew install fnm
+curl -fsSL https://vite.plus | bash
+vp env default lts
 ```
 
-FNM is lazy-loaded: the first `node`/`npm`/`npx` call runs `fnm env --use-on-cd | source`. If completions are missing, `fnm completions --shell fish`. After changing fish config, `just update` (or `just stow fish`) and `reload`.
+`vp env current` shows the resolved version, `vp env pin <version>` pins a project, and `vp env clean` removes unused runtimes.
 
 Global Node packages are in `packages/node_packages.txt`; JavaScript CLIs belong in `packages/bun_packages.txt` because Bun owns globals here.
 

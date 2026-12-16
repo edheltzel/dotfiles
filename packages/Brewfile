@@ -136,7 +136,6 @@ brew 'bun'                    # All-in-one toolkit for JS/TS
 brew 'composer'               # PHP package manager
 brew 'deno'                   # Deno JavaScript/TypeScript runtime
 brew 'lucapette/tap/fakedata' # Generate fake data - Go
-brew 'fnm'                    # Switching Node versions
 brew 'go'                     # Compiler for Go Lang
 brew 'lua'                    # Lua interpreter
 brew 'luarocks'               # Package manager for Lua

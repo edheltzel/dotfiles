@@ -113,11 +113,6 @@
           "value" : "/Applications/Empryo.app"
         },
         {
-          "key" : "t",
-          "type" : "application",
-          "value" : "/Applications/Tern.app"
-        },
-        {
           "iconPath" : "/Applications/ChatGPT.app",
           "key" : "x",
           "label" : "Codex",
