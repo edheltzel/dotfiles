@@ -326,7 +326,7 @@ If not already installed by bootstrap:
 
 ```shell
 curl -fsSL https://vite.plus | bash
-vp env default lts
+"$HOME/.vite-plus/bin/vp" env default lts
 ```
 
 `vp env current` shows the resolved version, `vp env pin <version>` pins a project, and `vp env clean` removes unused runtimes.

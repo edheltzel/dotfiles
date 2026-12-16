@@ -29,22 +29,38 @@ install_brew_packages() {
   success "Finished installing Homebrew packages."
 }
 
+run_node_packages() {
+  local line
+  local -a entries packages=()
+  while IFS= read -r line || [[ -n "$line" ]]; do
+    read -r -a entries <<< "$line"
+    if [[ ${#entries[@]} -gt 0 ]]; then
+      packages+=("${entries[@]}")
+    fi
+  done < "$node_packages" || return 1
+  [[ ${#packages[@]} -gt 0 ]] || return 1
+  PATH="$HOME/.vite-plus/bin:$PATH" "$HOME/.vite-plus/bin/npm" "$1" -g "${packages[@]}"
+}
+
 # Install Node with Vite+ and set latest LTS as default, then install npm packages
 install_node_packages() {
-  if ! command -v vp &>/dev/null; then
+  local bin="$HOME/.vite-plus/bin" prefix
+  export PATH="$bin:$PATH"
+  if [[ ! -x "$bin/vp" ]]; then
     substep_info "Installing Vite+..."
-    curl -fsSL https://vite.plus | bash
-    export PATH="$HOME/.vite-plus/bin:$PATH"
+    (set -o pipefail; curl -fsSL https://vite.plus | bash) || return 1
+    [[ -x "$bin/vp" ]] || return 1
     substep_success "Vite+ installed."
   fi
 
   info "Setting Node LTS as the Vite+ default..."
-  vp env default lts
+  "$bin/vp" env default lts || return 1
 
   # Install NPM packages
   info "Installing NPM packages..."
-  npm install -g $(cat $node_packages)
-  corepack enable
+  prefix=$("$bin/npm" prefix -g) || return 1
+  run_node_packages install || return 1
+  "$prefix/bin/corepack" enable || return 1
   success "All NPM global packages installed."
 }
 # Install global packages with Bun
@@ -150,12 +166,12 @@ uninstall_brew_packages() {
 }
 
 uninstall_node_packages() {
-  if ! command -v npm &>/dev/null; then
-    error "npm not available; nothing to uninstall."
+  if [[ ! -x "$HOME/.vite-plus/bin/npm" ]]; then
+    error "Vite+ npm is unavailable; cannot uninstall Node packages."
     return 1
   fi
   info "Uninstalling NPM global packages..."
-  npm uninstall -g $(cat $node_packages)
+  run_node_packages uninstall || return 1
   success "NPM global packages uninstalled."
 }
 
@@ -244,7 +260,7 @@ run_action() {
   install:rust) install_rust_packages ;;
   install:all)
     install_brew_packages
-    install_node_packages
+    install_node_packages || return 1
     install_ruby_packages
     install_rust_packages
     install_bun_packages
@@ -257,12 +273,14 @@ run_action() {
   uninstall:ruby) uninstall_ruby_packages ;;
   uninstall:rust) uninstall_rust_packages ;;
   uninstall:all)
-    uninstall_bun_packages
-    uninstall_pnpm_packages
-    uninstall_node_packages
-    uninstall_rust_packages
-    uninstall_ruby_packages
-    uninstall_brew_packages
+    local result=0
+    uninstall_bun_packages || result=1
+    uninstall_pnpm_packages || result=1
+    uninstall_node_packages || result=1
+    uninstall_rust_packages || result=1
+    uninstall_ruby_packages || result=1
+    uninstall_brew_packages || result=1
+    return "$result"
     ;;
   *)
     error "Unknown action/target: $action $target"
