@@ -50,7 +50,7 @@ Unified theme switching system for all applications in dotfiles.
 
 ‡‡ herdr-app uses `herdr-app/themes/<name>.json` when that file exists and skips every other theme. It writes `theme` and the matching light/dark `appearance` in `settings.json` and applies `app.theme` to a running window. Eldritch Dusk is its light theme.
 
-†† Rex imports `rex/<theme>` (a Ghostty theme file; the non-custom ones are generated from the matching kitty theme) with `rex do client.theme.import`. Rex puts it in the light or dark slot that matches the file and reuses the theme on re-import; the switcher then sets the matching appearance mode. Rex.app must be open with Remote Control on, otherwise Rex is skipped.
+†† Rex imports `rex/<theme>` (a Ghostty theme file; the non-custom ones are generated from the matching kitty theme) with `rex do client.theme.import`. Rex puts it in the light or dark slot that matches the file and reuses the theme on re-import; the switcher then sets the matching appearance mode. Rex.app must be open with Remote Control on, otherwise Rex is skipped. The switcher prefers `rex` on PATH and falls back to the CLI bundled in `/Applications/Rex.app`.
 
 ‡‡‡ Empryo writes the same id to `theme.name` (TUI, hot-reloads) and `appearance.themeId` (desktop) in `~/.empryo/config.json`, and drops the cached `appearance.themeTokens` so the desktop rebuilds them. Built-in ids are used except `tokyonight` → `tokyo-night`, `gruvbox` → `gruvbox-dark-medium`, `proxysoul` → `proxysoul-main`; Eldritch and Eldritch Dusk are custom themes copied from `empryo/<name>.json` into `~/.empryo/themes/`. A running desktop window may need a restart to pick up the change.
 

@@ -629,6 +629,7 @@ update_herdr_app() {
 # appearance switch makes that slot visible. Needs Rex.app open with Remote Control.
 update_rex() {
   local theme="$1"
+  local PATH="$PATH:/Applications/Rex.app/Contents/Helpers/Rex Server.rex/Contents/MacOS"
 
   if ! is_installed rex; then
     MISSING_APPS+=("rex")
@@ -648,7 +649,11 @@ update_rex() {
     warning "rex → skipped (app not running or Remote Control off)"
     return
   fi
-  rex "do" client.appearance.switch_mode mode="$(get_mdterm_theme "$theme")" &>/dev/null || true
+  if ! rex "do" client.appearance.switch_mode mode="$(get_mdterm_theme "$theme")" &>/dev/null; then
+    SKIPPED_APPS+=("rex (appearance switch failed)")
+    warning "rex → imported $theme but could not switch appearance"
+    return
+  fi
 
   UPDATED_APPS+=("rex → $theme")
   success "rex → $theme"
