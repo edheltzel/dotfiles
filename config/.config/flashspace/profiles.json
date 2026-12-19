@@ -85,6 +85,11 @@
               "bundleIdentifier" : "ai.storyteller.craft-anything",
               "iconPath" : "/Applications/Craft Anything.app/Contents/Resources/craft-anything.icns",
               "name" : "Craft Anything"
+            },
+            {
+              "bundleIdentifier" : "com.raycast.agents",
+              "iconPath" : "/Applications/Raycast Agents.app/Contents/Resources/AppIcon-Production.icns",
+              "name" : "Raycast Agents"
             }
           ],
           "display" : "PA278QV",

@@ -30,3 +30,4 @@ x 2026-12-15 2026-12-15 Fold neovim and zsh into config, retire readinglist and 
 x 2026-12-15 2026-12-15 Re-review dotfiles cleanup fixes R1-R3 on mito/dotfiles-cleanup-2; independent PASS, integrated locally on WIP +dotfiles report:git:3232a824b5568ff3b5ac1d5978f3e311e2ae9241 status:done
 2026-12-15 Re-clone dotfiles on other machines after 2026-12-15 history rewrite (do not pull old clones) +dotfiles
 x 2026-12-15 2026-12-15 Decide whether to drop tracked gh extension binaries (~208MB history) +dotfiles status:done
+x 2026-12-19 2026-12-19 Use bundled Rex CLI for theme switching +.dotfiles report:config/.config/theme-switcher/README.md status:done

@@ -32,7 +32,8 @@ config/.config/lazygit/state.yml
 ### Karabiner ###
 karabiner/automatic_backups/
 
-### Raycast Extensions ###
+### Raycast ###
+config/.config/raycast/config.json
 config/raycast/extensions/
 *.rayconfig
 

@@ -70,7 +70,7 @@ delivery = "herdr"
 position = "top-right"
 
 [theme]
-name = "catppuccin-latte"
+name = "terminal"
 auto_switch = false
 
 ### keybindings ###
