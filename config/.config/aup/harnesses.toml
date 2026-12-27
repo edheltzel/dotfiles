@@ -77,9 +77,12 @@ version = "/opt/homebrew/bin/cursor-agent"
 args = "upgrade --cask cursor-cli"
 
 [[harness]]
+label = "GAP Packages"
+color = "8FD3C8"
+binary = "gap"
+args = "update"
+
+[[harness]]
 label = "Skills"
 color = "A9B4D0"
-binary = "gap"
-installed = "gap"
-version = "gap"
-args = "update"
+skills_provider = "gap"
