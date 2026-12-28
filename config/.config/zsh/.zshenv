@@ -68,6 +68,7 @@ path=($HOME/.composer/vendor/bin $path)
 # --- Other tools ---
 path=(
   $HOME/.local/bin
+  $HOME/.blood/bin
   $HOMEBREW_PREFIX/opt/openssl@1.1/bin
   $HOMEBREW_PREFIX/opt/make/libexec/gnubin
   /Applications/Warp.app/Contents/MacOS

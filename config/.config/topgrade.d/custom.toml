@@ -1,10 +1,15 @@
 [git]
 pull_predefined = false
 repos = [
-  "~/Developer/AI/Skills/claude-cybersecurity/",
-  "~/Developer/AI/Skills/claude-seo/",
-  "~/Developer/AI/Skills/MattPocock/",
-  "~/Developer/AI/Skills/DoxFramework/",
+  "~/Developer/AISkills/claude-cybersecurity/",
+  "~/Developer/AISkills/claude-seo/",
+  "~/Developer/AISkills/MattPocock/",
+  "~/Developer/AISkills/Marketing/",
+  "~/Developer/AISkills/UISkills/",
+  "~/Developer/AISkills/EmilKowalski-SkillsInterface",
+  "~/Developer/AISkills/DoxFramework/",
+  "~/Developer/Apps/3D-Nurb",
+  "",
 ]
 # Custom commands
 [commands]
